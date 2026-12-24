@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Ostrel &amp; Fenn: what the shop earned</title>
+<meta name="description" content="The same invented shop and the same numbers as the roast, told calmly.">
+<link rel="canonical" href="https://kirilldodon2-ux.github.io/roast-my-business/mercy.html">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Roast My Business">
+<meta property="og:title" content="Mercy: what the shop earned">
+<meta property="og:description" content="The same invented shop and the same numbers as the roast, told calmly.">
+<meta property="og:url" content="https://kirilldodon2-ux.github.io/roast-my-business/mercy.html">
+<meta property="og:image" content="https://kirilldodon2-ux.github.io/roast-my-business/link-mercy.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<style>
+/* One printed sheet. Black ink is money the shop has, grey is money that
+   went out, red is only ever a loss. */
+:root {
+  --ink: #111;
+  --soft: #595959;
+  --spent: #b9b9b9;
+  --loss: #b3261e;
+  --hair: #dcdcdc;
+  --serif: "Times New Roman", Times, "Liberation Serif", "Nimbus Roman", serif;
+  --sans: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: #fff; -webkit-text-size-adjust: 100%; }
+body {
+  color: var(--ink); background: #fff;
+  font: 1.25rem/1.42 var(--serif);
+  font-variant-numeric: lining-nums;
+  max-width: 72rem; margin: 0 auto; padding: 3rem 3rem 6rem;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact;
+}
+section { margin-top: 6.5rem; }
+h1 { font-size: 3.5rem; line-height: 1.04; letter-spacing: -.022em; font-weight: 400; max-width: 17em; text-wrap: balance; }
+h1 em { font-style: normal; text-decoration: underline double .045em; text-underline-offset: .15em; text-decoration-skip-ink: none; }
+h2 { font-size: 2rem; line-height: 1.12; letter-spacing: -.012em; font-weight: 700; text-wrap: balance; }
+h3 { font-size: 1.5rem; line-height: 1.16; letter-spacing: -.008em; font-weight: 700; text-wrap: balance; }
+p { text-wrap: pretty; }
+.intro { max-width: 40em; margin-top: .5rem; }
+.num { font-variant-numeric: lining-nums tabular-nums; text-align: right; white-space: nowrap; }
+.minus { color: var(--loss); }
+
+/* top of the sheet */
+.mast { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 2rem; margin-bottom: 5.5rem; }
+.mast b { font-weight: 700; }
+.lede { font-size: 1.5rem; line-height: 1.36; max-width: 33em; margin-top: 1.6rem; }
+
+/* the statement: a table and a chart in the same rows */
+.sum { margin-top: 2rem; }
+.sum-row { display: grid; grid-template-columns: 17rem 8.5rem 1fr; column-gap: 2.5rem; align-items: center; min-height: 2.5rem; }
+.sum-row .track { position: relative; height: 1.25rem; }
+.track i { position: absolute; top: 0; bottom: 0; background: var(--spent); min-width: 1px; }
+.sum .track i::after { content: ""; position: absolute; top: 100%; height: var(--drop, 1.25rem); border-left: 1px solid var(--spent); left: 0; }
+.sum .track i.up::after { left: auto; right: 0; }
+.sum .track i.thru { background: none; width: 0; min-width: 0; top: -.65rem; bottom: -1.25rem; border-left: 1px solid var(--spent); }
+.sum .track i.thru::after { display: none; }
+.sum .total .track i::after { left: auto; right: 0; }
+.sum .total .track i { --drop: 2.15rem; }
+.sum .last .track i::after { display: none; }
+.track i.have { background: var(--ink); }
+.track i.loss { background: var(--loss); }
+.sum-row.total { font-weight: 700; margin-bottom: .9rem; }
+.sum-row.total .num { border-top: 1px solid var(--ink); padding-top: .15rem; }
+.sum-row.last .num { border-bottom: 3px double var(--ink); padding-bottom: .1rem; }
+.sum-row.last { font-size: 1.5rem; min-height: 3.2rem; margin-top: .4rem; margin-bottom: 0; }
+.unknown { font-style: italic; color: var(--soft); }
+
+/* three things */
+.three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem; margin-top: 2.2rem; list-style: none; counter-reset: n; }
+.three li { counter-increment: n; }
+.three li::before { content: counter(n); display: block; font-size: 3rem; line-height: 1; margin-bottom: .8rem; }
+.three p { margin-top: .6rem; }
+
+/* products */
+.goods { width: 100%; margin-top: 2rem; border-collapse: collapse; }
+.goods th { font: 400 .9375rem/1.2 var(--sans); color: var(--soft); text-align: right; padding: 0 0 .7rem 2rem; vertical-align: bottom; }
+.goods th:first-child { text-align: left; padding-left: 0; }
+.goods th.plot { text-align: left; }
+.goods td { padding: .42rem 0 .42rem 2rem; vertical-align: baseline; }
+.goods td:first-child { padding-left: 0; }
+.goods td.plot { width: 40%; vertical-align: middle; }
+.goods .track { position: relative; height: 1.25rem; }
+.goods .track i.open { background: none; border: 1px solid var(--ink); }
+.goods .axis::before { content: ""; position: absolute; left: var(--zero); top: -.7rem; bottom: -.7rem; border-left: 1px solid var(--ink); }
+.goods .why td { padding-top: 0; font-style: italic; color: var(--soft); }
+.goods .earned { font-weight: 700; }
+.goods .small { display: none; }
+
+/* weeks */
+.weeks { position: relative; margin-top: 2.4rem; }
+.key { font: .9375rem/1.4 var(--sans); min-height: 1.4em; margin-bottom: 1.6rem; display: flex; flex-wrap: wrap; gap: 0 1.6rem; }
+.key span::before { content: ""; display: inline-block; width: .8em; height: .8em; margin-right: .5em; background: var(--spent); vertical-align: -.05em; }
+.key .kept::before { background: var(--ink); }
+.key .lost::before { background: var(--loss); }
+.plot-area { position: relative; height: 19rem; margin-left: 3.6rem; }
+.plot-area hr { position: absolute; left: 0; right: 0; border: 0; border-top: 1px solid var(--hair); }
+.plot-area hr.zero { border-color: var(--ink); z-index: 2; }
+.plot-area .tick { position: absolute; right: 100%; margin-right: .8rem; transform: translateY(50%); font: .9375rem/1 var(--sans); color: var(--soft); white-space: nowrap; }
+.cols { position: absolute; inset: 0; display: flex; }
+.wk { flex: 1; display: block; outline: 0; }
+.wk .bar { position: relative; display: block; height: 100%; margin: 0 14%; }
+.wk .bar i { position: absolute; left: 0; right: 0; background: var(--spent); }
+.wk .bar i.have { background: var(--ink); }
+.wk .bar i.loss { background: var(--loss); }
+.weeks:has(.wk:hover) .key, .weeks:has(.wk:focus) .key { visibility: hidden; }
+.wk .read { position: absolute; left: -3.6rem; bottom: 100%; margin-bottom: 1.6rem; font: .9375rem/1.4 var(--sans); right: 0; opacity: 0; pointer-events: none; }
+.wk:hover .read, .wk:focus .read { opacity: 1; z-index: 3; }
+.wk:hover .bar i:not(.have, .loss), .wk:focus .bar i:not(.have, .loss) { background: #8d8d8d; }
+.dates { display: flex; margin: .7rem 0 0 3.6rem; font: .9375rem/1.2 var(--sans); color: var(--soft); }
+.dates span { flex: 1; white-space: nowrap; }
+.dates span b { font-weight: 400; display: block; margin-left: 14%; width: 0; }
+details { margin-top: 1.6rem; }
+summary { cursor: pointer; font: .9375rem/1.4 var(--sans); color: var(--soft); }
+.plain { border-collapse: collapse; margin-top: 1rem; }
+.plain th { font: 400 .9375rem/1.2 var(--sans); color: var(--soft); text-align: right; padding: 0 0 .5rem 2.4rem; }
+.plain td { padding: .2rem 0 .2rem 2.4rem; }
+.plain th:first-child, .plain td:first-child { text-align: left; padding-left: 0; }
+
+/* stock */
+.stock { margin-top: 2.2rem; display: grid; grid-template-columns: 17rem 1fr; gap: 1.1rem 2.5rem; }
+.stock .line { position: relative; margin-right: 9rem; }
+.stock .line::before { content: ""; position: absolute; left: 0; width: var(--w); top: 50%; border-top: 3px solid var(--ink); }
+.stock .line::after { content: ""; position: absolute; left: var(--w); top: 50%; width: .75rem; height: .75rem; margin: calc(-.375rem + 1.5px) 0 0 -.375rem; border-radius: 50%; background: var(--ink); }
+.stock .line span { position: absolute; left: calc(var(--w) + 1rem); top: 50%; transform: translateY(-50%); white-space: nowrap; }
+.stock .name { align-self: center; }
+.stock .name small { font-size: 1rem; color: var(--soft); display: block; line-height: 1.2; }
+
+/* notes */
+.notes { columns: 2; column-gap: 3.5rem; margin-top: 1.8rem; font-size: 1.125rem; line-height: 1.42; }
+.notes p { break-inside: avoid; margin-bottom: .95rem; }
+
+@media screen and (max-width: 820px) {
+  body { font-size: 1.1875rem; padding: 1.5rem 1.25rem 4rem; }
+  section { margin-top: 4.5rem; }
+  h1 { font-size: 2.375rem; line-height: 1.06; }
+  h2 { font-size: 1.75rem; }
+  .mast { margin-bottom: 3rem; }
+  .mast, .mast b, .mast span { display: block; }
+  .lede { font-size: 1.3125rem; margin-top: 1.2rem; }
+  .sum-row { grid-template-columns: 1fr auto; column-gap: 1rem; row-gap: .35rem; margin-bottom: .95rem; }
+  .sum-row .track { grid-column: 1 / -1; height: 1rem; }
+  .sum .track i::after, .sum .track i.thru { display: none; }
+  .sum-row .track:empty, .sum-row .track:has(.thru) { display: none; }
+  .sum-row.total { margin-bottom: 1.6rem; }
+  .three { grid-template-columns: 1fr; gap: 2.4rem; }
+  .three li { display: grid; grid-template-columns: 2.6rem 1fr; }
+  .three li::before { font-size: 2.6rem; line-height: .8; margin: 0; }
+  .goods, .goods tbody, .goods tr, .goods td { display: block; }
+  .goods thead { display: none; }
+  .goods tr { display: grid; grid-template-columns: 1fr auto; margin-bottom: 1.1rem; }
+  .goods td, .goods td:first-child { padding: 0; }
+  .goods .wide { display: none; }
+  .goods .small { display: block; font-size: 1rem; color: var(--soft); font-weight: 400; }
+  .goods td.earned { order: 2; }
+  .goods td.plot { order: 3; grid-column: 1 / -1; width: auto; margin-top: .35rem; }
+  .goods .track { height: 1rem; }
+  .goods .axis::before { top: -.2rem; bottom: -.2rem; }
+  .goods .why { display: block; margin-top: -.6rem; }
+  .plot-area { height: 15rem; margin-left: 3.1rem; }
+  .plot-area .tick { margin-right: .5rem; }
+  .plot-area .tick, .dates, .key, .wk .read { font-size: .875rem; }
+  .dates { margin-left: 3.1rem; }
+  .wk .bar { margin: 0 9%; }
+  .wk .read { left: -3.1rem; }
+  .plain { width: 100%; }
+  .plain th, .plain td { padding-left: .8rem; vertical-align: bottom; }
+  .stock { display: block; }
+  .stock .line { height: 1.6rem; margin: .2rem 8rem 1.1rem 0; }
+  .notes { columns: 1; }
+}
+
+@page {
+  size: A4; margin: 15mm 16mm 17mm;
+  @bottom-left { content: "Ostrel & Fenn"; font: 8.5pt "Times New Roman", serif; }
+  @bottom-right { content: "Page " counter(page) " of " counter(pages); font: 8.5pt "Times New Roman", serif; }
+}
+@media print {
+  html { font-size: 8.6pt; }
+  body { max-width: none; padding: 0; }
+  section { margin-top: 3.4rem; }
+  h1 { font-size: 3.3rem; }
+  .mast { margin-bottom: 2.6rem; }
+  .sum { margin-top: 1.2rem; }
+  .sum-row { grid-template-columns: 15rem 8rem 1fr; column-gap: 2rem; min-height: 2.15rem; }
+  .sum .track i { --drop: 1rem; }
+  .sum .total .track i { --drop: 1.9rem; }
+  .three { gap: 2.2rem; margin-top: 1.6rem; }
+  .three li::before { font-size: 2.4rem; margin-bottom: .5rem; }
+  .goods { margin-top: 1.4rem; }
+  .goods td { padding-top: .24rem; padding-bottom: .24rem; }
+  .goods th, .goods td { padding-left: 1.4rem; }
+  .goods .axis::before { top: -.5rem; bottom: -.5rem; }
+  .goods .why td { padding-top: 0; }
+  .weeks { margin-top: 1.5rem; }
+  .plot-area { height: 15rem; }
+  .stock { grid-template-columns: 15rem 1fr; }
+  h2, h3, .intro { break-after: avoid; }
+  .three li, .sum, .goods tr, .weeks, .stock { break-inside: avoid; }
+  details, .wk .read { display: none; }
+  .sheet { break-before: page; margin-top: 0; }
+}
+</style>
+</head>
+<body>
+<header>
+<p class="mast"><b>Ostrel &amp; Fenn</b><span>31 August to 29 November 2026</span></p>
+<h1>The shop took in $53,171 and earned <em>$6,521</em>.</h1>
+<p class="lede">That is 12 cents of every dollar that came in, after paying for products, postage, payment fees, ads and packaging. The Enamel Mug has no cost on file, so the true figure is lower by whatever you paid for 107 pieces.</p>
+</header>
+<section>
+<h2>Where the money went</h2>
+<div class="sum">
+<div class="sum-row "><span>Sales at full price</span><span class="num">$56,214.00</span><span class="track"><i class="have up" style="left:0.000%;width:100.000%"></i></span></div>
+<div class="sum-row "><span>Discounts</span><span class="num">−$3,037.70</span><span class="track"><i class="" style="left:94.596%;width:5.404%"></i></span></div>
+<div class="sum-row "><span>Delivery paid by customers</span><span class="num">$2,381.12</span><span class="track"><i class="have up" style="left:94.596%;width:4.236%"></i></span></div>
+<div class="sum-row "><span>Refunds</span><span class="num">−$2,386.67</span><span class="track"><i class="" style="left:94.586%;width:4.246%"></i></span></div>
+<div class="sum-row total"><span>Money in</span><span class="num">$53,170.75</span><span class="track"><i class="have" style="left:0.000%;width:94.586%"></i></span></div>
+<div class="sum-row "><span>Products</span><span class="num">−$25,371.50</span><span class="track"><i class="" style="left:49.453%;width:45.134%"></i></span></div>
+<div class="sum-row "><span class=unknown>Cost of Enamel Mug</span><span class="num unknown">unknown</span><span class="track"><i class="thru" style="left:49.453%"></i></span></div>
+<div class="sum-row "><span>Postage</span><span class="num">−$7,412.00</span><span class="track"><i class="" style="left:36.267%;width:13.185%"></i></span></div>
+<div class="sum-row "><span>Payment fees</span><span class="num">−$1,856.41</span><span class="track"><i class="" style="left:32.965%;width:3.302%"></i></span></div>
+<div class="sum-row "><span>Ads</span><span class="num">−$11,400.00</span><span class="track"><i class="" style="left:12.685%;width:20.280%"></i></span></div>
+<div class="sum-row "><span>Packaging</span><span class="num">−$610.00</span><span class="track"><i class="" style="left:11.600%;width:1.085%"></i></span></div>
+<div class="sum-row total last"><span>Earned</span><span class="num">$6,520.84</span><span class="track"><i class="have" style="left:0.000%;width:11.600%"></i></span></div>
+</div>
+</section>
+<section>
+<h2>Three things to do next</h2>
+<ol class="three">
+<li><div><h3>Reorder Carbon Steel Pan, 28 cm and Walnut Board, Large</h3><p>At the pace of the last 28 days, Walnut Board, Large will be gone around 9 December. Together they earn about $537 a week.</p></div></li>
+<li><div><h3>Test spending less on ads</h3><p>Before ads the shop earned $18,531. Ads took $11,400 of it. Pause the weakest campaign for two weeks and see if orders fall.</p></div></li>
+<li><div><h3>Make the BLACKFRIDAY discount smaller</h3><p>The 87 orders with this code kept 7 cents of every dollar before ads. Orders without a code kept 38 cents of every dollar. Next time offer less, or leave out the thin-margin products.</p></div></li>
+</ol>
+</section>
+<section class="sheet">
+<h2>Which products feed the shop</h2>
+<p class="intro">Carbon Steel Pan, Walnut Board and Stoneware Bowl brought 56% of the profit. From each product its own cost and its share of postage and payment fees is taken off. Ads are not split.</p>
+<table class="goods">
+<thead><tr><th>Product</th><th class="wide">Sold</th><th class="wide">Sales</th><th class="wide">Earned on each</th><th>Earned</th><th class="plot"></th></tr></thead>
+<tbody>
+<tr><td>Carbon Steel Pan<span class="small">161 sold, $11,977 in sales</span></td><td class="num wide">161</td><td class="num wide">$11,977</td><td class="num wide">$33.10</td><td class="num earned">$5,329</td><td class="plot"><div class="track axis" style="--zero:16.103%"><i class="have" style="left:16.103%;width:83.897%"></i></div></td></tr>
+<tr><td>Walnut Board<span class="small">91 sold, $7,158 in sales</span></td><td class="num wide">91</td><td class="num wide">$7,158</td><td class="num wide">$30.10</td><td class="num earned">$2,739</td><td class="plot"><div class="track axis" style="--zero:16.103%"><i class="have" style="left:16.103%;width:43.124%"></i></div></td></tr>
+<tr><td>Stoneware Bowl<span class="small">217 sold, $5,691 in sales</span></td><td class="num wide">217</td><td class="num wide">$5,691</td><td class="num wide">$11.02</td><td class="num earned">$2,392</td><td class="plot"><div class="track axis" style="--zero:16.103%"><i class="have" style="left:16.103%;width:37.650%"></i></div></td></tr>
+<tr><td>Pepper Mill<span class="small">72 sold, $5,029 in sales</span></td><td class="num wide">72</td><td class="num wide">$5,029</td><td class="num wide">$31.99</td><td class="num earned">$2,303</td><td class="plot"><div class="track axis" style="--zero:16.103%"><i class="have" style="left:16.103%;width:36.263%"></i></div></td></tr>
+<tr><td>Linen Apron<span class="small">86 sold, $4,428 in sales</span></td><td class="num wide">86</td><td class="num wide">$4,428</td><td class="num wide">$20.80</td><td class="num earned">$1,789</td><td class="plot"><div class="track axis" style="--zero:16.103%"><i class="have" style="left:16.103%;width:28.166%"></i></div></td></tr>
+<tr><td>Oak Spoon Set<span class="small">105 sold, $3,114 in sales</span></td><td class="num wide">105</td><td class="num wide">$3,114</td><td class="num wide">$13.95</td><td class="num earned">$1,464</td><td class="plot"><div class="track axis" style="--zero:16.103%"><i class="have" style="left:16.103%;width:23.055%"></i></div></td></tr>
+<tr><td>Butter Dish<span class="small">64 sold, $2,032 in sales</span></td><td class="num wide">64</td><td class="num wide">$2,032</td><td class="num wide">$12.28</td><td class="num earned">$786</td><td class="plot"><div class="track axis" style="--zero:16.103%"><i class="have" style="left:16.103%;width:12.375%"></i></div></td></tr>
+<tr><td>Brass Ladle<span class="small">45 sold, $1,857 in sales</span></td><td class="num wide">45</td><td class="num wide">$1,857</td><td class="num wide">$16.04</td><td class="num earned">$722</td><td class="plot"><div class="track axis" style="--zero:16.103%"><i class="have" style="left:16.103%;width:11.367%"></i></div></td></tr>
+<tr><td>Salt Cellar<span class="small">81 sold, $1,714 in sales</span></td><td class="num wide">81</td><td class="num wide">$1,714</td><td class="num wide">$7.99</td><td class="num earned">$647</td><td class="plot"><div class="track axis" style="--zero:16.103%"><i class="have" style="left:16.103%;width:10.182%"></i></div></td></tr>
+<tr><td>Cast Iron Trivet<span class="small">39 sold, $1,323 in sales</span></td><td class="num wide">39</td><td class="num wide">$1,323</td><td class="num wide">$7.19</td><td class="num earned">$280</td><td class="plot"><div class="track axis" style="--zero:16.103%"><i class="have" style="left:16.103%;width:4.415%"></i></div></td></tr>
+<tr><td>Beeswax Candles<span class="small">79 sold, $1,645 in sales</span></td><td class="num wide">79</td><td class="num wide">$1,645</td><td class="num wide">$0.85</td><td class="num earned">$67</td><td class="plot"><div class="track axis" style="--zero:16.103%"><i class="have" style="left:16.103%;width:1.055%"></i></div></td></tr>
+<tr><td>Tea Towel Set<span class="small">119 sold, $1,946 in sales</span></td><td class="num wide">119</td><td class="num wide">$1,946</td><td class="num wide minus">−$1.45</td><td class="num earned minus">−$172</td><td class="plot"><div class="track axis" style="--zero:16.103%"><i class="loss" style="left:13.388%;width:2.715%"></i></div></td></tr>
+<tr class="why"><td colspan="6">Lost to postage: it cost $350 more than customers paid for delivery.</td></tr>
+<tr><td>Glass Carafe<span class="small">75 sold, $1,277 in sales</span></td><td class="num wide">75</td><td class="num wide">$1,277</td><td class="num wide minus">−$13.64</td><td class="num earned minus">−$1,023</td><td class="plot"><div class="track axis" style="--zero:16.103%"><i class="loss" style="left:0.000%;width:16.103%"></i></div></td></tr>
+<tr class="why"><td colspan="6">Lost to refunds: $1,661 went back to customers.</td></tr>
+<tr><td>Enamel Mug<span class="small">107 sold, $1,599 in sales</span></td><td class="num wide">107</td><td class="num wide">$1,599</td><td class="num wide unknown">unknown</td><td class="num earned unknown">unknown</td><td class="plot"><div class="track axis" style="--zero:16.103%"><i class="open" style="left:16.103%;width:19.358%"></i></div></td></tr>
+<tr class="why"><td colspan="6">No cost on file. $1,230 is what is left before paying for the 107 pieces themselves.</td></tr>
+</tbody>
+</table>
+</section>
+<section>
+<h2>Week by week</h2>
+<p class="intro">Busy is not the same as good. The week of 23 November brought the most money, $6,153, and earned $904. The week of 9 November brought $5,579 and earned $2,282. Ads and other shared costs are not split by date.</p>
+<div class="weeks">
+<p class="key"><span class="kept">Earned before ads</span><span>Spent on products, postage and fees</span></p>
+<div class="plot-area"><hr style="bottom:0.000%" class=zero><span class="tick" style="bottom:0.000%">$0</span><hr style="bottom:25.000%"><span class="tick" style="bottom:25.000%">$2,000</span><hr style="bottom:50.000%"><span class="tick" style="bottom:50.000%">$4,000</span><hr style="bottom:75.000%"><span class="tick" style="bottom:75.000%">$6,000</span><hr style="bottom:100.000%"><span class="tick" style="bottom:100.000%">$8,000</span><div class="cols"><span class="wk" tabindex="0" aria-label="Week of 31 August: $2,775 came in, $967 earned"><span class="read">Week of 31 August: $2,775 came in, $967 earned</span><span class="bar"><i style="bottom:calc(12.083% + 2px);height:calc(22.601% - 2px)"></i><i class="have" style="bottom:0.000%;height:12.083%"></i></span></span><span class="wk" tabindex="0" aria-label="Week of 7 September: $3,416 came in, $1,290 earned"><span class="read">Week of 7 September: $3,416 came in, $1,290 earned</span><span class="bar"><i style="bottom:calc(16.124% + 2px);height:calc(26.578% - 2px)"></i><i class="have" style="bottom:0.000%;height:16.124%"></i></span></span><span class="wk" tabindex="0" aria-label="Week of 14 September: $3,610 came in, $1,270 earned"><span class="read">Week of 14 September: $3,610 came in, $1,270 earned</span><span class="bar"><i style="bottom:calc(15.873% + 2px);height:calc(29.252% - 2px)"></i><i class="have" style="bottom:0.000%;height:15.873%"></i></span></span><span class="wk" tabindex="0" aria-label="Week of 21 September: $3,457 came in, $1,382 earned"><span class="read">Week of 21 September: $3,457 came in, $1,382 earned</span><span class="bar"><i style="bottom:calc(17.275% + 2px);height:calc(25.939% - 2px)"></i><i class="have" style="bottom:0.000%;height:17.275%"></i></span></span><span class="wk" tabindex="0" aria-label="Week of 28 September: $3,419 came in, $1,163 earned"><span class="read">Week of 28 September: $3,419 came in, $1,163 earned</span><span class="bar"><i style="bottom:calc(14.538% + 2px);height:calc(28.195% - 2px)"></i><i class="have" style="bottom:0.000%;height:14.538%"></i></span></span><span class="wk" tabindex="0" aria-label="Week of 5 October: $4,117 came in, $1,573 earned"><span class="read">Week of 5 October: $4,117 came in, $1,573 earned</span><span class="bar"><i style="bottom:calc(19.664% + 2px);height:calc(31.796% - 2px)"></i><i class="have" style="bottom:0.000%;height:19.664%"></i></span></span><span class="wk" tabindex="0" aria-label="Week of 12 October: $4,591 came in, $1,772 earned"><span class="read">Week of 12 October: $4,591 came in, $1,772 earned</span><span class="bar"><i style="bottom:calc(22.145% + 2px);height:calc(35.249% - 2px)"></i><i class="have" style="bottom:0.000%;height:22.145%"></i></span></span><span class="wk" tabindex="0" aria-label="Week of 19 October: $3,780 came in, $1,474 earned"><span class="read">Week of 19 October: $3,780 came in, $1,474 earned</span><span class="bar"><i style="bottom:calc(18.423% + 2px);height:calc(28.826% - 2px)"></i><i class="have" style="bottom:0.000%;height:18.423%"></i></span></span><span class="wk" tabindex="0" aria-label="Week of 26 October: $3,637 came in, $1,344 earned"><span class="read">Week of 26 October: $3,637 came in, $1,344 earned</span><span class="bar"><i style="bottom:calc(16.794% + 2px);height:calc(28.671% - 2px)"></i><i class="have" style="bottom:0.000%;height:16.794%"></i></span></span><span class="wk" tabindex="0" aria-label="Week of 2 November: $4,280 came in, $1,562 earned"><span class="read">Week of 2 November: $4,280 came in, $1,562 earned</span><span class="bar"><i style="bottom:calc(19.529% + 2px);height:calc(33.968% - 2px)"></i><i class="have" style="bottom:0.000%;height:19.529%"></i></span></span><span class="wk" tabindex="0" aria-label="Week of 9 November: $5,579 came in, $2,282 earned"><span class="read">Week of 9 November: $5,579 came in, $2,282 earned</span><span class="bar"><i style="bottom:calc(28.526% + 2px);height:calc(41.215% - 2px)"></i><i class="have" style="bottom:0.000%;height:28.526%"></i></span></span><span class="wk" tabindex="0" aria-label="Week of 16 November: $4,357 came in, $1,549 earned"><span class="read">Week of 16 November: $4,357 came in, $1,549 earned</span><span class="bar"><i style="bottom:calc(19.357% + 2px);height:calc(35.099% - 2px)"></i><i class="have" style="bottom:0.000%;height:19.357%"></i></span></span><span class="wk" tabindex="0" aria-label="Week of 23 November: $6,153 came in, $904 earned"><span class="read">Week of 23 November: $6,153 came in, $904 earned</span><span class="bar"><i style="bottom:calc(11.304% + 2px);height:calc(65.608% - 2px)"></i><i class="have" style="bottom:0.000%;height:11.304%"></i></span></span></div></div>
+<div class="dates" aria-hidden="true"><span><b></b></span><span><b>September</b></span><span></span><span></span><span></span><span><b>October</b></span><span></span><span></span><span></span><span><b>November</b></span><span></span><span></span><span></span></div>
+</div>
+<details><summary>The same numbers as a table</summary>
+<table class="plain"><tr><th>Week</th><th>Came in</th><th>Earned before ads</th></tr><tr><td>Week of 31 August</td><td class="num">$2,774.76</td><td class="num">$966.64</td></tr><tr><td>Week of 7 September</td><td class="num">$3,416.21</td><td class="num">$1,289.93</td></tr><tr><td>Week of 14 September</td><td class="num">$3,610.00</td><td class="num">$1,269.84</td></tr><tr><td>Week of 21 September</td><td class="num">$3,457.12</td><td class="num">$1,382.01</td></tr><tr><td>Week of 28 September</td><td class="num">$3,418.60</td><td class="num">$1,163.02</td></tr><tr><td>Week of 5 October</td><td class="num">$4,116.80</td><td class="num">$1,573.09</td></tr><tr><td>Week of 12 October</td><td class="num">$4,591.48</td><td class="num">$1,771.58</td></tr><tr><td>Week of 19 October</td><td class="num">$3,779.97</td><td class="num">$1,473.85</td></tr><tr><td>Week of 26 October</td><td class="num">$3,637.20</td><td class="num">$1,343.50</td></tr><tr><td>Week of 2 November</td><td class="num">$4,279.80</td><td class="num">$1,562.36</td></tr><tr><td>Week of 9 November</td><td class="num">$5,579.31</td><td class="num">$2,282.11</td></tr><tr><td>Week of 16 November</td><td class="num">$4,356.50</td><td class="num">$1,548.57</td></tr><tr><td>Week of 23 November</td><td class="num">$6,153.00</td><td class="num">$904.34</td></tr></table></details>
+</section>
+<section>
+<h2>What is running out</h2>
+<p class="intro">The day each one will be gone if it keeps selling as it did in the last 28 days of the orders. Lines start on 29 November, when the products file was exported.</p>
+<div class="stock">
+<p class="name">Walnut Board, Large<small>9 left, 6 a week</small></p><div class="line" style="--w:41.667%"><span>9 December</span></div>
+<p class="name">Carbon Steel Pan, 28 cm<small>23 left, 11 a week</small></p><div class="line" style="--w:58.333%"><span>13 December</span></div>
+<p class="name">Linen Apron, Flax<small>14 left, 5 a week</small></p><div class="line" style="--w:75.000%"><span>17 December</span></div>
+<p class="name">Stoneware Bowl, Slate<small>38 left, 11 a week</small></p><div class="line" style="--w:100.000%"><span>23 December</span></div>
+</div>
+</section>
+<section>
+<h2>How this was counted</h2>
+<div class="notes">
+<p><b>Orders.</b> 639 paid orders with 1,341 items. Left out: 2 test orders, 5 cancelled orders and 3 unpaid orders worth $260.</p>
+<p><b>Tax.</b> $903.12 of sales tax was collected. It belongs to the tax office, not to the shop, so it is in none of the figures above.</p>
+<p><b>Gift cards.</b> $200.00 of gift cards was sold. That is money you owe in goods, so it is not income yet.</p>
+<p><b>Refunds.</b> A refund is taken off the order it belongs to, on the day of the order. If it matches the price of one product, it is taken off that product. If not, it is spread over the whole order. Refunded goods are counted as lost. If all of them went back on the shelf in good condition, the shop earned $1,335 more.</p>
+<p><b>Product costs.</b> Taken from the products file as it is today. If a supplier changed prices during the period, the page does not know. No cost was found for Enamel Mug. It is shown as unknown, never as zero.</p>
+<p><b>Postage.</b> $7,412.00 over 635 posted orders, the same for every order, then split by the number of items in it.</p>
+<p><b>Payment fees.</b> 2.9% plus $0.30 an order. Card fees are not returned when an order is refunded or cancelled, so they stay as a cost.</p>
+<p><b>What this is.</b> A summary to help you decide. It is not bookkeeping, tax advice or an audit. Compare it with your own books before you act on it.</p>
+<p><b>Privacy.</b> This page was made on this computer. It holds no customer names, emails or addresses.</p>
+</div>
+</section>
+<p style="margin-top:2.5rem;font-size:1.25rem;color:#111">An example made with an agent skill. <a href="./">Bring the demon back</a>. <a href="https://github.com/kirilldodon2-ux/roast-my-business">Get your own roast</a>.</p>
+</body>
+</html>
