@@ -1,0 +1,118 @@
+{
+  "level": 3,
+  "from": ["ads"],
+  "headline": "Your ads got paid more than you. Fire yourself.",
+  "lede": "635 parcels, thirteen weeks, $502 a week. I keep damned souls on better terms. I have read your files, walked past your window and scrolled your posts. Sit down. Lower.",
+  "bars": ["ads", "earned"],
+  "items": [
+    {
+      "from": ["came_back", "ads"],
+      "shown": "639 customers",
+      "true": "0 came back",
+      "fact": "639 people had you once. Not one wanted seconds in thirteen weeks. You paid $17.84 in ads for each of them to forget your name.",
+      "ask": "What did you do to bring one of them back? Take your time. I have eternity."
+    },
+    {
+      "from": ["busiest_week", "code_BLACKFRIDAY"],
+      "shown": "Your busiest week",
+      "true": "$904",
+      "fact": "All of Black Friday week, before ads. You worked the hardest and got paid the least of all thirteen weeks. With your own code you kept 7 cents of every dollar. A vending machine has more self-respect.",
+      "ask": "Whose idea was it? If it was yours, say it out loud."
+    },
+    {
+      "from": ["delivery"],
+      "shown": "Free delivery",
+      "true": "$5,031",
+      "fact": "Postage was $7,412. Customers covered $2,381. You licked the rest of the stamps yourself, three quarters of what you earned, just to be liked.",
+      "ask": "At what order size does free delivery stop hurting? Go on. Guess."
+    },
+    {
+      "from": ["loss_Tea Towel Set"],
+      "shown": "119 tea towel sets sold",
+      "true": "−$1.45",
+      "fact": "On each one, before ads. You found strangers and paid them to take your laundry. 119 times.",
+      "ask": "Raise the price or kill it. Which one, coward?"
+    },
+    {
+      "from": ["no_cost"],
+      "shown": "107 mugs sold",
+      "true": "Cost: ?",
+      "fact": "You have no idea what a mug costs you. You sold 107 of them anyway, like a drunk at an auction.",
+      "ask": "What do you pay for one? Touch the spreadsheet and I start again from the top."
+    },
+    {
+      "from": ["first_screen", "first_price"],
+      "shown": "Your shop on a phone",
+      "true": "0 products",
+      "fact": "I walked in with money and you asked for my email. No product. No price until the third screen. Just a box, and an x the size of a flea. I have met tax inspectors with better manners.",
+      "ask": "What do you sell? Say it in five words, then put those five words there.",
+      "picture": {
+        "file": "pictures/shop-phone.jpg",
+        "alt": "First screen of the shop on a phone, covered by a box that asks for an email",
+        "crop": [0, 0.2, 1, 0.4],
+        "mark": [0.875, 0.227, 0.09, 0.034]
+      }
+    },
+    {
+      "from": ["star_product", "refunds_Glass Carafe", "right"],
+      "shown": "“Our icon”",
+      "true": "57 cents",
+      "fact": "Of every dollar the Glass Carafe brought in, handed straight back. It has 2.1 stars and you put it at the top of the page. The pan that feeds you is at the very bottom, last of eight. You hid the money behind the shame.",
+      "ask": "What is wrong with the carafe? You know. I can smell that you know.",
+      "picture": {
+        "file": "pictures/shop-computer-whole.jpg",
+        "alt": "The Glass Carafe on the front page, called our icon, with two stars out of five",
+        "crop": [0.565, 0.445, 0.27, 0.095],
+        "mark": [0.578, 0.4825, 0.165, 0.0125]
+      }
+    },
+    {
+      "from": ["bread_post", "stock_Walnut Board - Large"],
+      "shown": "1,204 likes",
+      "true": "0 replies",
+      "fact": "Bread on your Walnut Board. The one thing you posted that anybody loved. Six people begged to buy it and you left them there, talking to a loaf. Also, 9 large ones left. The shelf is bare around 9 December.",
+      "ask": "Are you shy, or do you just hate money? Answer them tonight. All of them.",
+      "picture": {
+        "file": "pictures/posts.jpg",
+        "alt": "The post everybody loved: bread on the Walnut Board, with 1,204 likes and 86 comments",
+        "crop": [0, 0.553, 1, 0.24],
+        "mark": [0, 0.7755, 0.36, 0.0165]
+      }
+    },
+    {
+      "from": ["sale_posts", "profile"],
+      "shown": "Nine posts",
+      "true": "5 scream sale",
+      "fact": "BLACK FRIDAY. LAST CHANCE. SALE SALE SALE. 12 likes at most. You are shouting at pigeons and the pigeons have left. Your profile says “A feeling, not a shop.” The till agrees.",
+      "ask": "When did you last show a thing somebody could want? The bread. Exactly. The bread.",
+      "picture": {
+        "file": "pictures/posts.jpg",
+        "alt": "The last nine posts, five of them are sale signs",
+        "crop": [0, 0.077, 1, 0.452],
+        "mark": [0.645, 0.3555, 0.285, 0.027]
+      }
+    }
+  ],
+  "ideas": [
+    {
+      "from": ["refunds_Glass Carafe"],
+      "name": "A funeral",
+      "text": "Stop ordering the Glass Carafe and bury it in public. Write the obituary: it lived for 75 sales and gave back 57 cents of every dollar. People share a funeral. Nobody shares a discount."
+    },
+    {
+      "from": ["delivery"],
+      "name": "Three buttons",
+      "text": "Let people choose their delivery. “Free, and the owner cries.” “We split it.” “I pay, I am an adult.” You are $5,031 short. Honesty is cheaper than ads, and much funnier."
+    },
+    {
+      "from": ["came_back"],
+      "name": "A rude card",
+      "text": "Put it in every parcel: “Do not come back.” On the other side, one good reason to. None of your 639 customers agreed to get your emails, so the parcel is the only place where you may still speak."
+    }
+  ],
+  "right": {
+    "from": ["right"],
+    "text": "The Carbon Steel Pan earned $5,329, almost twice as much as anything else you sell. Good. That is what behaving looks like. Now move it to the top of the page."
+  },
+  "note": "Ostrel & Fenn, its shop, its posts and all its numbers are invented."
+}

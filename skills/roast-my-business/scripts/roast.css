@@ -1,0 +1,101 @@
+:root { --ink: #111; --soft: #595959; --spent: #b9b9b9; --pen: #c4161c; color-scheme: light; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: #fff; -webkit-text-size-adjust: 100%; }
+body { background: #fff; color: var(--ink); font: 1.375rem/1.4 "Times New Roman", Times, "Liberation Serif", serif; max-width: 72rem; margin: 0 auto; padding: 3rem 3rem 5rem; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+p { text-wrap: pretty; }
+.mast { display: flex; justify-content: space-between; gap: 2rem; font-size: 1.25rem; margin-bottom: 1rem; }
+/* The desk is one black line. He stands behind it and his claws hang over the edge. */
+.stage { position: relative; display: grid; grid-template-columns: 1fr var(--he); align-items: end; --he: min(38rem, 50vw); --claws: calc(var(--he) * .117); margin-bottom: var(--claws); }
+.stage::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; border-bottom: 2px solid var(--ink); }
+.demon { display: block; width: var(--he); height: auto; margin-bottom: calc(-1 * var(--claws)); position: relative; z-index: 1; font: 700 12.5px Menlo, Consolas, "DejaVu Sans Mono", monospace; overflow: visible; -webkit-user-select: none; user-select: none; }
+h1 { font-size: min(5.75rem, 7.4vw); line-height: .96; letter-spacing: -.03em; font-weight: 400; padding-bottom: 1.6rem; }
+.bars { margin: 3rem 0 3rem; display: grid; gap: .9rem; }
+.who { display: grid; grid-template-columns: var(--label, 4rem) 1fr 11rem; align-items: center; column-gap: 1.4rem; font-size: 1.5rem; }
+.who b { font-size: 2.25rem; font-weight: 400; line-height: 1; }
+.line { height: 1.5rem; }
+.line i { display: block; height: 100%; background: var(--spent); }
+.line i.you { background: var(--ink); }
+.lede { font-size: 1.75rem; line-height: 1.3; max-width: 27em; }
+.soft { margin-top: 1.2rem; color: var(--soft); }
+.mark { position: relative; display: inline-block; white-space: nowrap; }
+.mark svg { position: absolute; left: -9%; top: -14%; width: 118%; height: 128%; overflow: visible; pointer-events: none; }
+.mark.loop svg { left: -11%; top: -17%; width: 122%; height: 138%; }
+.who .mark.loop svg { left: -14%; top: -28%; width: 128%; height: 156%; }
+.mark.under svg, .mark.wave svg { left: -2%; top: 4%; width: 104%; height: 100%; }
+.mark.box svg { left: -.18em; top: -8%; width: calc(100% + .4em); height: 118%; }
+.mark path { fill: none; stroke: var(--pen); stroke-width: 4px; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+ol { list-style: none; margin-top: 3rem; display: grid; row-gap: 5.5rem; }
+li { display: grid; grid-template-columns: 24rem 1fr; column-gap: 3rem; align-items: start; }
+.shown { font-size: 1.75rem; line-height: 1.15; margin-bottom: .9rem; }
+.shown path { stroke-width: 2.5px; }
+.shown .mark { white-space: normal; }
+.shown .mark svg { left: -3%; width: 106%; }
+.n { font-size: var(--n, 4.75rem); line-height: 1; letter-spacing: -.03em; }
+.says { padding-top: .15rem; max-width: 29em; }
+.ask { font-size: 2rem; line-height: 1.16; letter-spacing: -.012em; font-weight: 700; margin-top: 1rem; text-wrap: balance; }
+.ask span { display: inline-block; }
+section { margin-top: 7rem; }
+.part h2 { font-size: 2.75rem; font-weight: 400; letter-spacing: -.02em; border-top: 2px solid var(--ink); padding-top: 1rem; }
+/* A piece of the owner's own screenshot, with the pen drawn over it. */
+.shot { position: relative; margin-top: 1.8rem; width: 100%; }
+.cut { position: absolute; inset: 0; overflow: hidden; outline: 1px solid #d0d0d0; }
+.cut img { position: absolute; height: auto; max-width: none; display: block; }
+.pen { position: absolute; overflow: visible; }
+.pen path { fill: none; stroke: var(--pen); stroke-width: 4px; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+h2 { font-size: 2rem; line-height: 1.12; letter-spacing: -.012em; margin-bottom: .6rem; }
+.side { padding-left: 27rem; }
+.mad ol { margin-top: 2.6rem; row-gap: 2.6rem; }
+.idea { font-size: 2.75rem; line-height: 1.05; letter-spacing: -.02em; }
+section p { max-width: 29em; }
+.sign { margin-top: 4.2rem; font-size: 1.125rem; color: var(--soft); }
+.sign span { display: block; border-top: 1px solid var(--ink); width: 22rem; max-width: 100%; margin-bottom: .5rem; }
+footer { margin-top: 7rem; font-size: 1.125rem; color: var(--soft); max-width: 46em; }
+@media screen and (max-width: 900px) {
+  body { font-size: 1.25rem; padding: 1.5rem 1.25rem 3.5rem; }
+  .mast { display: block; font-size: 1.1875rem; margin-bottom: 3.2rem; }
+  .mast b, .mast span { display: block; }
+  .stage { display: flex; flex-direction: column-reverse; align-items: center; --claws: 0px; }
+  .stage::after { display: none; }
+  .demon { width: 100%; max-width: 32rem; }
+  h1 { font-size: min(3.5rem, 14vw); width: 100%; padding: 1.2rem 0 0; }
+  .bars { margin: 2.4rem 0 2.2rem; gap: 1.5rem; }
+  .who { grid-template-columns: 1fr auto; row-gap: .5rem; font-size: 1.375rem; padding-right: .8rem; }
+  .who .line { grid-column: 1 / -1; order: 3; height: 1.25rem; }
+  .who b { font-size: 1.875rem; }
+  .lede { font-size: 1.4375rem; }
+  ol { margin-top: 2.4rem; row-gap: 4.5rem; }
+  li { display: block; }
+  .shown { font-size: 1.5rem; }
+  .n { font-size: min(3.75rem, 14.5vw); margin: 0 0 1.4rem; }
+  .n .mark { margin-left: .35rem; }
+  .n .mark.loop svg { left: max(-9%, -1.5rem); width: calc(100% + min(18%, 3rem)); }
+  .shot { margin: 0 0 1.6rem; }
+  .ask { font-size: 1.6875rem; }
+  section { margin-top: 5rem; }
+  .side { padding-left: 0; }
+  .mad ol { margin-top: 2.2rem; row-gap: 2.4rem; }
+  .idea { font-size: 2.25rem; margin-bottom: .5rem; }
+  footer { margin-top: 5rem; }
+}
+/* The side margins sit inside the page, so a pen mark may cross them. */
+@page { size: A4; margin: 15mm 6mm; }
+@media print {
+  html { font-size: 7.7pt; }
+  .stage { --he: 31rem; }
+  body { max-width: none; padding: 0 10mm; }
+  .mark path { stroke-width: 2.4px; }
+  .shown path { stroke-width: 1.6px; }
+  .n { font-size: 4rem; }
+  .mast { margin-bottom: 3.4rem; }
+  .bars { margin: 2.4rem 0 2rem; }
+  ol { margin-top: 1.6rem; row-gap: 3rem; }
+  h1 { font-size: 5.75rem; }
+  li { grid-template-columns: 21rem 1fr; break-inside: avoid; }
+  section { margin-top: 3.2rem; break-inside: avoid; }
+  .part { break-inside: auto; }
+  h2 { break-after: avoid; }
+  .pen path { stroke-width: 2px; }
+  .side { padding-left: 24rem; }
+  .mad ol { margin-top: 1.6rem; row-gap: 1.6rem; }
+  footer { margin-top: 4rem; }
+}

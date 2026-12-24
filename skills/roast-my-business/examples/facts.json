@@ -1,0 +1,308 @@
+{
+ "shop": "Ostrel & Fenn",
+ "currency": "USD",
+ "period": "31 August to 29 November 2026",
+ "how_sure": "known",
+ "amounts": {
+  "money_in": {
+   "cents": 5317075,
+   "text": "$53,171"
+  },
+  "products": {
+   "cents": 2537150,
+   "text": "$25,372"
+  },
+  "postage": {
+   "cents": 741200,
+   "text": "$7,412"
+  },
+  "fees": {
+   "cents": 185641,
+   "text": "$1,856"
+  },
+  "ads": {
+   "cents": 1140000,
+   "text": "$11,400"
+  },
+  "refunds": {
+   "cents": 238667,
+   "text": "$2,387"
+  },
+  "discounts": {
+   "cents": 303770,
+   "text": "$3,038"
+  },
+  "before_ads": {
+   "cents": 1853084,
+   "text": "$18,531"
+  },
+  "earned": {
+   "cents": 652084,
+   "text": "$6,521"
+  }
+ },
+ "basics": {
+  "id": "basics",
+  "about": "the whole shop",
+  "at_stake": "$0.00",
+  "shown": "",
+  "true": "",
+  "say": [
+   "The file covers 31 August to 29 November 2026: 91 days, 13 full weeks.",
+   "That is $502 earned in an average week.",
+   "639 paid orders, 635 parcels posted, 1,341 items sold.",
+   "$53,171 came in and $6,521 was earned.",
+   "Ads cost $11,400."
+  ],
+  "ask_about": "",
+  "numbers": [
+   "$11,400",
+   "$11,400.00",
+   "$501.60",
+   "$502",
+   "$53,170.75",
+   "$53,171",
+   "$6,520.84",
+   "$6,521"
+  ]
+ },
+ "findings": [
+  {
+   "id": "ads",
+   "about": "ads against what the owner keeps",
+   "at_stake": "$11,400",
+   "shown": "$53,171 in sales",
+   "true": "$6,521 kept",
+   "say": [
+    "After products, postage and fees $18,531 was left. Ads took $11,400, 62 cents of every dollar of it.",
+    "Packaging took $610 more.",
+    "The owner kept $6,521."
+   ],
+   "ask_about": "which customers would have come without ads, and how the owner knows",
+   "numbers": [
+    "$11,400",
+    "$11,400.00",
+    "$18,530.84",
+    "$18,531",
+    "$6,520.84",
+    "$6,521",
+    "$610",
+    "$610.00"
+   ]
+  },
+  {
+   "id": "came_back",
+   "about": "customers who bought once",
+   "at_stake": "$5,700",
+   "shown": "639 customers",
+   "true": "0 came back",
+   "say": [
+    "639 different people bought in these 91 days. 0 of them bought again.",
+    "Somebody who bought before this period looks like a new customer in the file.",
+    "Ads cost $17.84 for each order.",
+    "0 of them agreed to get emails."
+   ],
+   "ask_about": "what the shop does after the first order to bring people back",
+   "numbers": [
+    "$17.84"
+   ]
+  },
+  {
+   "id": "delivery",
+   "about": "who pays for delivery",
+   "at_stake": "$5,031",
+   "shown": "Free delivery",
+   "true": "$5,031",
+   "say": [
+    "Posting 635 orders cost $7,412. Customers paid $2,381 of it, the shop paid the other $5,031.",
+    "301 orders went out with free delivery.",
+    "What the shop paid for delivery is 77% of what it earned."
+   ],
+   "ask_about": "from what order size free delivery makes sense",
+   "numbers": [
+    "$2,381",
+    "$2,381.12",
+    "$5,030.88",
+    "$5,031",
+    "$7,412",
+    "$7,412.00"
+   ]
+  },
+  {
+   "id": "refunds_Glass Carafe",
+   "about": "refunds of the Glass Carafe",
+   "at_stake": "$1,661",
+   "shown": "75 sold: Glass Carafe",
+   "true": "57 cents",
+   "say": [
+    "75 pieces of the Glass Carafe were sold. $1,661 of the $2,938 they brought in was refunded, 57 cents of every dollar.",
+    "After everything the Glass Carafe lost $1,023 before ads.",
+    "The file does not say why people wanted their money back."
+   ],
+   "ask_about": "what is wrong with it",
+   "numbers": [
+    "$1,022.87",
+    "$1,023",
+    "$1,661",
+    "$1,661.14",
+    "$2,937.90",
+    "$2,938"
+   ]
+  },
+  {
+   "id": "stock_Carbon Steel Pan - 28 cm",
+   "about": "stock of the Carbon Steel Pan, 28 cm",
+   "at_stake": "$1,456",
+   "shown": "Carbon Steel Pan, 28 cm",
+   "true": "23 left",
+   "say": [
+    "Carbon Steel Pan, 28 cm: 23 left, about 11 a week sold in the last 28 days.",
+    "The Carbon Steel Pan earned $5,329 before ads, number 1 of all products.",
+    "That is all kinds of it together. The other kinds have 64 left.",
+    "At this pace the last one goes around 13 December.",
+    "Christmas is 12 days after that.",
+    "Counted from 29 November, the day the products file was exported. Compare it with today.",
+    "The file does not say whether more is already on its way."
+   ],
+   "ask_about": "whether the reorder is placed",
+   "numbers": [
+    "$5,329",
+    "$5,329.27"
+   ]
+  },
+  {
+   "id": "code_BLACKFRIDAY",
+   "about": "the discount code BLACKFRIDAY",
+   "at_stake": "$1,426",
+   "shown": "87 orders with BLACKFRIDAY",
+   "true": "7 cents",
+   "say": [
+    "87 orders with the code BLACKFRIDAY kept 7 cents of every dollar before ads. The code took $2,335 off the price.",
+    "Orders without a code kept 38 cents of every dollar."
+   ],
+   "ask_about": "what the discount was supposed to bring",
+   "numbers": [
+    "$2,334.50",
+    "$2,335"
+   ]
+  },
+  {
+   "id": "no_cost",
+   "about": "products without a cost",
+   "at_stake": "$800",
+   "shown": "107 sold: Enamel Mug",
+   "true": "Cost: ?",
+   "say": [
+    "Enamel Mug: 107 pieces sold for $1,599 and no cost on file, so nobody can say if they earn anything."
+   ],
+   "ask_about": "what one piece costs to buy",
+   "numbers": [
+    "$1,599",
+    "$1,599.20"
+   ]
+  },
+  {
+   "id": "stock_Walnut Board - Large",
+   "about": "stock of the Walnut Board, Large",
+   "at_stake": "$692",
+   "shown": "Walnut Board, Large",
+   "true": "9 left",
+   "say": [
+    "Walnut Board, Large: 9 left, about 6 a week sold in the last 28 days.",
+    "The Walnut Board earned $2,739 before ads, number 2 of all products.",
+    "That is all kinds of it together. The other kinds have 58 left.",
+    "At this pace the last one goes around 9 December.",
+    "Christmas is 16 days after that.",
+    "Counted from 29 November, the day the products file was exported. Compare it with today.",
+    "The file does not say whether more is already on its way."
+   ],
+   "ask_about": "whether the reorder is placed",
+   "numbers": [
+    "$2,739",
+    "$2,739.31"
+   ]
+  },
+  {
+   "id": "busiest_week",
+   "about": "the busiest week",
+   "at_stake": "$521",
+   "shown": "Your busiest week",
+   "true": "$904",
+   "say": [
+    "The week of 23 November had 105 orders, more than any other, and brought in $6,153.",
+    "It left $904 before ads, the least of all 13 weeks. An average week left $1,425."
+   ],
+   "ask_about": "whose idea that week was and what it was for",
+   "numbers": [
+    "$1,425",
+    "$1,425.45",
+    "$6,153",
+    "$6,153.00",
+    "$904",
+    "$904.34"
+   ]
+  },
+  {
+   "id": "loss_Tea Towel Set",
+   "about": "the Tea Towel Set loses money",
+   "at_stake": "$172",
+   "shown": "119 sold: Tea Towel Set",
+   "true": "−$1.45",
+   "say": [
+    "119 pieces of the Tea Towel Set were sold and lost $172 together, $1.45 on each one, before ads.",
+    "One brings in $16.35 on average, after discounts and refunds and without tax. It costs $14.20 to buy.",
+    "Posting it cost $350 more than customers paid for delivery.",
+    "With the same discounts and refunds the price would have to go up by about $1.60 to break even."
+   ],
+   "ask_about": "raise the price, sell it only in a set, or stop",
+   "numbers": [
+    "$1.45",
+    "$1.60",
+    "$14.20",
+    "$16.35",
+    "$172",
+    "$172.47",
+    "$350",
+    "$350.37",
+    "−$1.45"
+   ]
+  },
+  {
+   "id": "unpaid",
+   "about": "orders nobody paid for",
+   "at_stake": "$130",
+   "shown": "3 orders",
+   "true": "Not paid",
+   "say": [
+    "3 orders worth $260 are waiting for payment. They are not in any other figure."
+   ],
+   "ask_about": "whether anybody sent a reminder",
+   "numbers": [
+    "$259.50",
+    "$260"
+   ]
+  },
+  {
+   "id": "right",
+   "about": "the thing the owner did right",
+   "at_stake": "$0.00",
+   "shown": "Carbon Steel Pan",
+   "true": "$5,329",
+   "say": [
+    "The Carbon Steel Pan earned $5,329 before ads, more than any other product, $33 on each one.",
+    "The next one, the Walnut Board, earned $2,739, so the best one earned 1.9 times as much.",
+    "It brings 29% of the profit of all products that earn."
+   ],
+   "ask_about": "why it is not shown first everywhere",
+   "numbers": [
+    "$2,739",
+    "$2,739.31",
+    "$33",
+    "$33.10",
+    "$5,329",
+    "$5,329.27"
+   ]
+  }
+ ],
+ "notes": []
+}

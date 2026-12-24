@@ -1,0 +1,38 @@
+{
+  "name": "roast-my-business",
+  "version": "1.0.0",
+  "description": "A sarcastic AI demon billionaire reads your shop's numbers, website and posts, and roasts your business with savage questions, mad legal ideas and a calm profit report.",
+  "author": {
+    "name": "Kirill Dodon",
+    "url": "https://dodon.one"
+  },
+  "homepage": "https://github.com/kirilldodon2-ux/roast-my-business",
+  "repository": "https://github.com/kirilldodon2-ux/roast-my-business",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "roast",
+    "business-review",
+    "shopify",
+    "ecommerce",
+    "profit",
+    "landing-page",
+    "social-media",
+    "csv",
+    "report",
+    "humor"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Roast My Business",
+    "shortDescription": "A roast and a report from your AI demon billionaire",
+    "longDescription": "A sarcastic AI demon billionaire reads your shop's numbers, website and posts, and roasts your business with savage questions, mad legal ideas and a calm profit report.",
+    "developerName": "Kirill Dodon",
+    "category": "Productivity",
+    "capabilities": [],
+    "websiteURL": "https://github.com/kirilldodon2-ux/roast-my-business",
+    "defaultPrompt": [
+      "Roast my shop. The orders and products exports are in this folder. Punish me.",
+      "Roast my website and my last nine posts. Be gentle."
+    ]
+  }
+}

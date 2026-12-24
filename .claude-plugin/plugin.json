@@ -1,0 +1,24 @@
+{
+  "name": "roast-my-business",
+  "version": "1.0.0",
+  "description": "A sarcastic AI demon billionaire reads your shop's numbers, website and posts, and roasts your business with savage questions, mad legal ideas and a calm profit report.",
+  "author": {
+    "name": "Kirill Dodon",
+    "url": "https://dodon.one"
+  },
+  "homepage": "https://github.com/kirilldodon2-ux/roast-my-business",
+  "repository": "https://github.com/kirilldodon2-ux/roast-my-business",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "roast",
+    "business-review",
+    "shopify",
+    "ecommerce",
+    "profit",
+    "landing-page",
+    "social-media",
+    "csv",
+    "report",
+    "humor"
+  ]
+}

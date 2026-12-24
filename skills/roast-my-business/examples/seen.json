@@ -1,0 +1,40 @@
+{
+  "seen": [
+    {
+      "id": "first_screen",
+      "part": "window",
+      "source": "pictures/shop-phone.jpg",
+      "saw": "First screen on a phone: a box asking for an email covers it. 0 products and 0 prices are visible. The x that closes the box is tiny and pale grey. Behind the box it only says: Slowness, held."
+    },
+    {
+      "id": "first_price",
+      "part": "window",
+      "source": "pictures/shop-phone-whole.jpg",
+      "saw": "On a phone the first price comes on the third screen."
+    },
+    {
+      "id": "star_product",
+      "part": "window",
+      "source": "pictures/shop-computer-whole.jpg",
+      "saw": "The first product on the page is the Glass Carafe, called 'Our icon', with 2.1 stars from 31 reviews under its name. The Carbon Steel Pan is the last of the 8 products in the list."
+    },
+    {
+      "id": "sale_posts",
+      "part": "posts",
+      "source": "pictures/posts.jpg",
+      "saw": "5 of the last 9 posts are signs that shout about a sale and show no product: BLACK FRIDAY, LAST CHANCE, SHOP NOW, SALE SALE SALE, 10% OFF. They got 8 to 12 likes and 0 comments."
+    },
+    {
+      "id": "bread_post",
+      "part": "posts",
+      "source": "pictures/posts.jpg",
+      "saw": "The post of 11 October shows bread on the Walnut Board. 1,204 likes, 86 comments. All 6 comments on the picture are people who want the board (where to buy, size, stock, price, link). Under each of them it says No reply, so the shop gave 0 replies here. No other of the 9 posts has more than 21 likes. The caption is one word: Sunday."
+    },
+    {
+      "id": "profile",
+      "part": "posts",
+      "source": "pictures/posts.jpg",
+      "saw": "The profile says 'A feeling, not a shop.' Its link goes to the page our-story, not to the products."
+    }
+  ]
+}

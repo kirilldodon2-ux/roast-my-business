@@ -1,0 +1,22 @@
+Title,URL handle,Vendor,Type,Tags,Published on online store,Status,SKU,Option1 name,Option1 value,Price,Compare-at price,Cost per item,Charge tax,Inventory tracker,Inventory quantity,Continue selling when out of stock,Weight value (grams),Weight unit for display,Requires shipping,Gift card
+Carbon Steel Pan,carbon-steel-pan,Ostrel & Fenn,,,TRUE,Active,CSP-24,Size,24 cm,68.00,,29.80,TRUE,shopify,64,DENY,,g,TRUE,FALSE
+,carbon-steel-pan,,,,,,CSP-28,,28 cm,84.00,,35.60,TRUE,shopify,23,DENY,,g,TRUE,
+Walnut Board,walnut-board,Ostrel & Fenn,,,TRUE,Active,WAL-S,Size,Small,62.00,,29.90,TRUE,shopify,58,DENY,,g,TRUE,FALSE
+,walnut-board,,,,,,WAL-L,,Large,96.00,,46.20,TRUE,shopify,9,DENY,,g,TRUE,
+Pepper Mill,pepper-mill,Ostrel & Fenn,,,TRUE,Active,MIL-OAK,Finish,Oak,72.00,,31.50,TRUE,shopify,31,DENY,,g,TRUE,FALSE
+,pepper-mill,,,,,,MIL-BLK,,Black,72.00,,31.50,TRUE,shopify,47,DENY,,g,TRUE,
+Linen Apron,linen-apron,Ostrel & Fenn,,,TRUE,Active,APR-FLX,Colour,Flax,58.00,,24.40,TRUE,shopify,14,DENY,,g,TRUE,FALSE
+,linen-apron,,,,,,APR-INK,,Ink,58.00,,24.40,TRUE,shopify,72,DENY,,g,TRUE,
+Stoneware Bowl,stoneware-bowl,Ostrel & Fenn,,,TRUE,Active,BWL-SND,Glaze,Sand,28.00,,11.20,TRUE,shopify,120,DENY,,g,TRUE,FALSE
+,stoneware-bowl,,,,,,BWL-SLT,,Slate,28.00,,11.20,TRUE,shopify,38,DENY,,g,TRUE,
+Oak Spoon Set,oak-spoon-set,Ostrel & Fenn,,,TRUE,Active,SPN-SET,Title,Default Title,32.00,,11.40,TRUE,shopify,140,DENY,,g,TRUE,FALSE
+Brass Ladle,brass-ladle,Ostrel & Fenn,,,TRUE,Active,LDL-BRS,Title,Default Title,44.00,,20.10,TRUE,shopify,52,DENY,,g,TRUE,FALSE
+Butter Dish,butter-dish,Ostrel & Fenn,,,TRUE,Active,BTR-DSH,Title,Default Title,34.00,,14.80,TRUE,shopify,61,DENY,,g,TRUE,FALSE
+Salt Cellar,salt-cellar,Ostrel & Fenn,,,TRUE,Active,SLT-CLR,Title,Default Title,24.00,,9.20,TRUE,shopify,88,DENY,,g,TRUE,FALSE
+Cast Iron Trivet,cast-iron-trivet,Ostrel & Fenn,,,TRUE,Active,TRV-IRN,Title,Default Title,36.00,,21.70,TRUE,shopify,70,DENY,,g,TRUE,FALSE
+Beeswax Candles,beeswax-candles,Ostrel & Fenn,,,TRUE,Active,CDL-BEE,Title,Default Title,22.00,,16.10,TRUE,shopify,96,DENY,,g,TRUE,FALSE
+Tea Towel Set,tea-towel-set,Ostrel & Fenn,,,TRUE,Active,TWL-SET,Title,Default Title,18.00,,14.20,TRUE,shopify,150,DENY,,g,TRUE,FALSE
+Glass Carafe,glass-carafe,Ostrel & Fenn,,,TRUE,Active,CRF-GLS,Title,Default Title,42.00,,24.60,TRUE,shopify,83,DENY,,g,TRUE,FALSE
+Enamel Mug,enamel-mug,Ostrel & Fenn,,,TRUE,Active,MUG-WHT,Colour,White,16.00,,,TRUE,shopify,110,DENY,,g,TRUE,FALSE
+,enamel-mug,,,,,,MUG-BLU,,Blue,16.00,,,TRUE,shopify,90,DENY,,g,TRUE,
+Gift Card,gift-card,,,,,Active,GFT-050,Denominations,$50.00,50.00,,,FALSE,,,,,,FALSE,TRUE
