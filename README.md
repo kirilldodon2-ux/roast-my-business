@@ -2,7 +2,7 @@
 
 ![A demon in a suit, drawn out of currency signs, leans over a desk. Beside him: "Your ads got paid more than you. Fire yourself."](media/cover.png)
 
-**A roast and a report from your AI demon billionaire.** A free skill for Claude Code, Codex, Cursor and other AI agents. Give it your orders, your website and your last nine posts. It reads everything first, crosses out what you show people, writes what is really there, and asks the questions your friends are too polite to ask.
+**A roast and a report from your AI demon billionaire.** A skill for Claude Code, Codex, Cursor and other AI agents. Give it your orders, your website and your last nine posts. It reads everything first, crosses out what you show people, writes what is really there, and asks the questions your friends are too polite to ask.
 
 [See a finished roast](skills/roast-my-business/examples/roast.html) · [The same shop after "mercy"](skills/roast-my-business/examples/mercy.html) · [Read the skill](skills/roast-my-business/SKILL.md)
 
