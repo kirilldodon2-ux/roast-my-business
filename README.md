@@ -68,9 +68,9 @@ The scripts need Python 3.10 or newer and nothing else.
 
 Seventy words. He insists on all of them.
 
-<p align="center"><a href="media/full-name.mp4"><img src="media/full-name.webp" width="320" alt="The demon says his name. Every title pushes the ones before it higher, until a tower of text stands over him. He hits the desk and it falls. Last line: I got liquidated twice. My margins are still better than yours."></a></p>
+<p align="center"><img src="media/full-name.webp" width="320" alt="The demon says his name. Every title pushes the ones before it higher, until a tower of text stands over him. He hits the desk and it falls. Last line: I got liquidated twice. My margins are still better than yours."></p>
 
-<p align="center"><a href="media/full-name.mp4">Watch it with sound</a>, 22 seconds</p>
+<p align="center"><a href="media/full-name.mp4?raw=true">Download it with sound</a> (mp4, 22 seconds, 9 MB)</p>
 
 > Bullrunnimius Whaletradium Stonksmaximus Rugpullius Ebitdagoroth Amortizazel the Liquidated, First of His Ledger, Survivor of Tulip Mania, Father of Compound Interest, Duke of Hostile Takeovers, Rider of the Dead Cat Bounce, Devourer of Exit Liquidity, Buyer of Every Top, Keeper of Lost Seed Phrases, Wearer of Golden Parachutes, Lord of Seven Rented Lambos, Payer in Ninety Business Days, Too Big to Fail, Per My Last Email, Not Financial Advice, Plus Tax.
 
