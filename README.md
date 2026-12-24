@@ -4,7 +4,7 @@
 
 **A roast and a report from your AI demon billionaire.** A skill for Claude Code, Codex, Cursor and other AI agents. Give it your orders, your website and your last nine posts. It reads everything first, crosses out what you show people, writes what is really there, and asks the questions your friends are too polite to ask.
 
-[See a finished roast](skills/roast-my-business/examples/roast.html) · [The same shop after "mercy"](skills/roast-my-business/examples/mercy.html) · [Read the skill](skills/roast-my-business/SKILL.md)
+[See a finished roast](skills/roast-my-business/examples/roast.html) · [The same shop after "mercy"](skills/roast-my-business/examples/mercy.html) · [Read the skill](skills/roast-my-business/SKILL.md) · [Meet the demon](#his-full-name)
 
 > **119 tea towel sets sold.** On each one, before ads: −$1.45. You found strangers and paid them to take your laundry. 119 times.
 > Raise the price or kill it. Which one, coward?
@@ -63,6 +63,16 @@ The scripts need Python 3.10 or newer and nothing else.
 | Local models and anything else | anywhere, then say "Read roast-my-business/SKILL.md and follow it" |
 
 </details>
+
+## His full name
+
+Seventy words. He insists on all of them.
+
+<p align="center"><a href="media/full-name.mp4"><img src="media/full-name.webp" width="320" alt="The demon says his name. Every title pushes the ones before it higher, until a tower of text stands over him. He hits the desk and it falls. Last line: I got liquidated twice. My margins are still better than yours."></a></p>
+
+<p align="center"><a href="media/full-name.mp4">Watch it with sound</a>, 22 seconds</p>
+
+> Bullrunnimius Whaletradium Stonksmaximus Rugpullius Ebitdagoroth Amortizazel the Liquidated, First of His Ledger, Survivor of Tulip Mania, Father of Compound Interest, Duke of Hostile Takeovers, Rider of the Dead Cat Bounce, Devourer of Exit Liquidity, Buyer of Every Top, Keeper of Lost Seed Phrases, Wearer of Golden Parachutes, Lord of Seven Rented Lambos, Payer in Ninety Business Days, Too Big to Fail, Per My Last Email, Not Financial Advice, Plus Tax.
 
 ## What to give him
 
