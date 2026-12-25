@@ -12,10 +12,17 @@ REPO = "https://github.com/kirilldodon2-ux/roast-my-business"
 PAGES = (
     ("roast.html", "index.html", "link-roast.png", "Roast My Business: a finished roast",
      "An AI demon billionaire reads the numbers of an invented shop and tells it what hurts.",
-     '<a href="mercy.html">Say mercy</a> and he leaves. <a href="full-name.mp4">Hear his full name</a>, all seventy words.'),
+     '<a href="mercy.html">Say mercy</a> and he leaves. <a href="trader.html">See what he did to a trader</a>. '
+     '<a href="full-name.mp4">Hear his full name</a>, all seventy words.'),
     ("mercy.html", "mercy.html", "link-mercy.png", "Mercy: what the shop earned",
      "The same invented shop and the same numbers as the roast, told calmly.",
      'Claude, an AI, invented this shop and all its numbers. <a href="./">Bring the demon back</a>.'),
+    ("trader/roast.html", "trader.html", "link-trader.png", "Roast My Business: a roasted trader",
+     "An AI demon billionaire reads 127 trades of an invented trader. He counts what was done and never says what to buy.",
+     '<a href="trader-mercy.html">Say mercy</a> and he leaves. <a href="./">See what he did to a shop</a>.'),
+    ("trader/mercy.html", "trader-mercy.html", "link-trader-mercy.png", "Mercy: what the trades made",
+     "The same invented trader and the same numbers as the roast, told calmly.",
+     'Claude, an AI, invented this trader, the coins, the markets and all the numbers. <a href="trader.html">Bring the demon back</a>.'),
 )
 
 

@@ -4,7 +4,7 @@
 
 **A roast and a report from your AI demon billionaire.** A skill for Claude Code, Codex, Cursor and other AI agents. Give it your orders, your website and your last nine posts. It reads everything first, crosses out what you show people, writes what is really there, and asks the questions your friends are too polite to ask.
 
-[See a finished roast](https://kirilldodon2-ux.github.io/roast-my-business/) · [The same shop after "mercy"](https://kirilldodon2-ux.github.io/roast-my-business/mercy.html) · [Read the skill](skills/roast-my-business/SKILL.md) · [Meet the demon](#his-full-name)
+[See a finished roast](https://kirilldodon2-ux.github.io/roast-my-business/) · [The same shop after "mercy"](https://kirilldodon2-ux.github.io/roast-my-business/mercy.html) · [A roasted trader](https://kirilldodon2-ux.github.io/roast-my-business/trader.html) · [Read the skill](skills/roast-my-business/SKILL.md) · [Meet the demon](#his-full-name)
 
 > **119 tea towel sets sold.** On each one, before ads: −$1.45. You found strangers and paid them to take your laundry. 119 times.
 > Raise the price or kill it. Which one, coward?
@@ -96,7 +96,7 @@ A blog without a shop works as well. He looks at the dates between your posts, a
 
 > **127 trades in thirteen weeks.** Your trading apps made $1,337. You made $323. They slept.
 
-Give him a list of your own finished trades. He counts the fees, the trades after midnight, how long you kept the losers, how often you went back into the same thing, and what is left without your one lucky trade. The finished example is in [examples/trader](skills/roast-my-business/examples/trader).
+Give him a list of your own finished trades. He counts the fees, the trades after midnight, how long you kept the losers, how often you went back into the same thing, and what is left without your one lucky trade. [See a finished roast](https://kirilldodon2-ux.github.io/roast-my-business/trader.html) and [the same trader after "mercy"](https://kirilldodon2-ux.github.io/roast-my-business/trader-mercy.html). The files are in [examples/trader](skills/roast-my-business/examples/trader).
 
 | Your trades are from | What happens |
 | --- | --- |
