@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Captain Conviction: what the trades made</title>
+<meta name="description" content="The same invented trader and the same numbers as the roast, told calmly.">
+<link rel="canonical" href="https://kirilldodon2-ux.github.io/roast-my-business/trader-mercy.html">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Roast My Business">
+<meta property="og:title" content="Mercy: what the trades made">
+<meta property="og:description" content="The same invented trader and the same numbers as the roast, told calmly.">
+<meta property="og:url" content="https://kirilldodon2-ux.github.io/roast-my-business/trader-mercy.html">
+<meta property="og:image" content="https://kirilldodon2-ux.github.io/roast-my-business/link-trader-mercy.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<style>
+/* One printed sheet. Black ink is money the shop has, grey is money that
+   went out, red is only ever a loss. */
+:root {
+  --ink: #111;
+  --soft: #595959;
+  --spent: #b9b9b9;
+  --loss: #b3261e;
+  --hair: #dcdcdc;
+  --serif: "Times New Roman", Times, "Liberation Serif", "Nimbus Roman", serif;
+  --sans: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: #fff; -webkit-text-size-adjust: 100%; }
+body {
+  color: var(--ink); background: #fff;
+  font: 1.25rem/1.42 var(--serif);
+  font-variant-numeric: lining-nums;
+  max-width: 72rem; margin: 0 auto; padding: 3rem 3rem 6rem;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact;
+}
+section { margin-top: 6.5rem; }
+h1 { font-size: 3.5rem; line-height: 1.04; letter-spacing: -.022em; font-weight: 400; max-width: 17em; text-wrap: balance; }
+h1 em { font-style: normal; text-decoration: underline double .045em; text-underline-offset: .15em; text-decoration-skip-ink: none; }
+h2 { font-size: 2rem; line-height: 1.12; letter-spacing: -.012em; font-weight: 700; text-wrap: balance; }
+h3 { font-size: 1.5rem; line-height: 1.16; letter-spacing: -.008em; font-weight: 700; text-wrap: balance; }
+p { text-wrap: pretty; }
+.intro { max-width: 40em; margin-top: .5rem; }
+.num { font-variant-numeric: lining-nums tabular-nums; text-align: right; white-space: nowrap; }
+.minus { color: var(--loss); }
+
+/* top of the sheet */
+.mast { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 2rem; margin-bottom: 5.5rem; }
+.mast b { font-weight: 700; }
+.lede { font-size: 1.5rem; line-height: 1.36; max-width: 33em; margin-top: 1.6rem; }
+
+/* the statement: a table and a chart in the same rows */
+.sum { margin-top: 2rem; }
+.sum-row { display: grid; grid-template-columns: 17rem 8.5rem 1fr; column-gap: 2.5rem; align-items: center; min-height: 2.5rem; }
+.sum-row .track { position: relative; height: 1.25rem; }
+.track i { position: absolute; top: 0; bottom: 0; background: var(--spent); min-width: 1px; }
+.sum .track i::after { content: ""; position: absolute; top: 100%; height: var(--drop, 1.25rem); border-left: 1px solid var(--spent); left: 0; }
+.sum .track i.up::after { left: auto; right: 0; }
+.sum .track i.thru { background: none; width: 0; min-width: 0; top: -.65rem; bottom: -1.25rem; border-left: 1px solid var(--spent); }
+.sum .track i.thru::after { display: none; }
+.sum .total .track i::after { left: auto; right: 0; }
+.sum .total .track i { --drop: 2.15rem; }
+.sum .last .track i::after { display: none; }
+.track i.have { background: var(--ink); }
+.track i.loss { background: var(--loss); }
+.sum-row.total { font-weight: 700; margin-bottom: .9rem; }
+.sum-row.total .num { border-top: 1px solid var(--ink); padding-top: .15rem; }
+.sum-row.last .num { border-bottom: 3px double var(--ink); padding-bottom: .1rem; }
+.sum-row.last { font-size: 1.5rem; min-height: 3.2rem; margin-top: .4rem; margin-bottom: 0; }
+.unknown { font-style: italic; color: var(--soft); }
+
+/* three things */
+.three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem; margin-top: 2.2rem; list-style: none; counter-reset: n; }
+.three li { counter-increment: n; }
+.three li::before { content: counter(n); display: block; font-size: 3rem; line-height: 1; margin-bottom: .8rem; }
+.three p { margin-top: .6rem; }
+
+/* products */
+.goods td:first-child, .plain td:first-child { overflow-wrap: anywhere; }
+.goods { width: 100%; margin-top: 2rem; border-collapse: collapse; }
+.goods th { font: 400 .9375rem/1.2 var(--sans); color: var(--soft); text-align: right; padding: 0 0 .7rem 2rem; vertical-align: bottom; }
+.goods th:first-child { text-align: left; padding-left: 0; }
+.goods th.plot { text-align: left; }
+.goods td { padding: .42rem 0 .42rem 2rem; vertical-align: baseline; }
+.goods td:first-child { padding-left: 0; }
+.goods td.plot { width: 40%; vertical-align: middle; }
+.goods .track { position: relative; height: 1.25rem; }
+.goods .track i.open { background: none; border: 1px solid var(--ink); }
+.goods .axis::before { content: ""; position: absolute; left: var(--zero); top: -.7rem; bottom: -.7rem; border-left: 1px solid var(--ink); }
+.goods .why td { padding-top: 0; font-style: italic; color: var(--soft); }
+.goods .earned { font-weight: 700; }
+.goods .small { display: none; }
+
+/* weeks */
+.weeks { position: relative; margin-top: 2.4rem; }
+.key { font: .9375rem/1.4 var(--sans); min-height: 1.4em; margin-bottom: 1.6rem; display: flex; flex-wrap: wrap; gap: 0 1.6rem; }
+.key span::before { content: ""; display: inline-block; width: .8em; height: .8em; margin-right: .5em; background: var(--spent); vertical-align: -.05em; }
+.key .kept::before { background: var(--ink); }
+.key .lost::before { background: var(--loss); }
+.plot-area { position: relative; height: 19rem; margin-left: 3.6rem; }
+.plot-area hr { position: absolute; left: 0; right: 0; border: 0; border-top: 1px solid var(--hair); }
+.plot-area hr.zero { border-color: var(--ink); z-index: 2; }
+.plot-area .tick { position: absolute; right: 100%; margin-right: .8rem; transform: translateY(50%); font: .9375rem/1 var(--sans); color: var(--soft); white-space: nowrap; }
+.cols { position: absolute; inset: 0; display: flex; }
+.wk { flex: 1; display: block; outline: 0; }
+.wk .bar { position: relative; display: block; height: 100%; margin: 0 14%; }
+.wk .bar i { position: absolute; left: 0; right: 0; background: var(--spent); }
+.wk .bar i.have { background: var(--ink); }
+.wk .bar i.loss { background: var(--loss); }
+.weeks:has(.wk:hover) .key, .weeks:has(.wk:focus) .key { visibility: hidden; }
+.wk .read { position: absolute; left: -3.6rem; bottom: 100%; margin-bottom: 1.6rem; font: .9375rem/1.4 var(--sans); right: 0; opacity: 0; pointer-events: none; }
+.wk:hover .read, .wk:focus .read { opacity: 1; z-index: 3; }
+.wk:hover .bar i:not(.have, .loss), .wk:focus .bar i:not(.have, .loss) { background: #8d8d8d; }
+.dates { display: flex; margin: .7rem 0 0 3.6rem; font: .9375rem/1.2 var(--sans); color: var(--soft); }
+.dates span { flex: 1; white-space: nowrap; }
+.dates span b { font-weight: 400; display: block; margin-left: 14%; width: 0; }
+details { margin-top: 1.6rem; }
+summary { cursor: pointer; font: .9375rem/1.4 var(--sans); color: var(--soft); }
+.plain { border-collapse: collapse; margin-top: 1rem; }
+.plain th { font: 400 .9375rem/1.2 var(--sans); color: var(--soft); text-align: right; padding: 0 0 .5rem 2.4rem; }
+.plain td { padding: .2rem 0 .2rem 2.4rem; }
+.plain th:first-child, .plain td:first-child { text-align: left; padding-left: 0; }
+
+/* stock */
+.stock { margin-top: 2.2rem; display: grid; grid-template-columns: 17rem 1fr; gap: 1.1rem 2.5rem; }
+.stock .line { position: relative; margin-right: 9rem; }
+.stock .line::before { content: ""; position: absolute; left: 0; width: var(--w); top: 50%; border-top: 3px solid var(--ink); }
+.stock .line::after { content: ""; position: absolute; left: var(--w); top: 50%; width: .75rem; height: .75rem; margin: calc(-.375rem + 1.5px) 0 0 -.375rem; border-radius: 50%; background: var(--ink); }
+.stock .line span { position: absolute; left: calc(var(--w) + 1rem); top: 50%; transform: translateY(-50%); white-space: nowrap; }
+.stock .name { align-self: center; }
+.stock .name small { font-size: 1rem; color: var(--soft); display: block; line-height: 1.2; }
+
+/* notes */
+.notes { columns: 2; column-gap: 3.5rem; margin-top: 1.8rem; font-size: 1.125rem; line-height: 1.42; }
+.notes p { break-inside: avoid; margin-bottom: .95rem; }
+
+@media screen and (max-width: 820px) {
+  body { font-size: 1.1875rem; padding: 1.5rem 1.25rem 4rem; }
+  section { margin-top: 4.5rem; }
+  h1 { font-size: 2.375rem; line-height: 1.06; }
+  h2 { font-size: 1.75rem; }
+  .mast { margin-bottom: 3rem; }
+  .mast, .mast b, .mast span { display: block; }
+  .lede { font-size: 1.3125rem; margin-top: 1.2rem; }
+  .sum-row { grid-template-columns: 1fr auto; column-gap: 1rem; row-gap: .35rem; margin-bottom: .95rem; }
+  .sum-row .track { grid-column: 1 / -1; height: 1rem; }
+  .sum .track i::after, .sum .track i.thru { display: none; }
+  .sum-row .track:empty, .sum-row .track:has(.thru) { display: none; }
+  .sum-row.total { margin-bottom: 1.6rem; }
+  .three { grid-template-columns: 1fr; gap: 2.4rem; }
+  .three li { display: grid; grid-template-columns: 2.6rem 1fr; }
+  .three li::before { font-size: 2.6rem; line-height: .8; margin: 0; }
+  .goods, .goods tbody, .goods tr, .goods td { display: block; }
+  .goods thead { display: none; }
+  .goods tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 1rem; margin-bottom: 1.1rem; }
+  .goods td, .goods td:first-child { padding: 0; }
+  .goods .wide { display: none; }
+  .goods .small { display: block; font-size: 1rem; color: var(--soft); font-weight: 400; }
+  .goods td.earned { order: 2; }
+  .goods td.plot { order: 3; grid-column: 1 / -1; width: auto; margin-top: .35rem; }
+  .goods .track { height: 1rem; }
+  .goods .axis::before { top: -.2rem; bottom: -.2rem; }
+  .goods .why { display: block; margin-top: -.6rem; }
+  .plot-area { height: 15rem; margin-left: 3.1rem; }
+  .plot-area .tick { margin-right: .5rem; }
+  .plot-area .tick, .dates, .key, .wk .read { font-size: .875rem; }
+  .dates { margin-left: 3.1rem; }
+  .wk .bar { margin: 0 9%; }
+  .wk .read { left: -3.1rem; }
+  .plain { width: 100%; }
+  .plain th, .plain td { padding-left: .8rem; vertical-align: bottom; }
+  .stock { display: block; }
+  .stock .line { height: 1.6rem; margin: .2rem 8rem 1.1rem 0; }
+  .notes { columns: 1; }
+}
+
+@page {
+  size: A4; margin: 15mm 16mm 17mm;
+  @bottom-left { content: "Captain Conviction"; font: 8.5pt "Times New Roman", serif; }
+  @bottom-right { content: "Page " counter(page) " of " counter(pages); font: 8.5pt "Times New Roman", serif; }
+}
+@media print {
+  html { font-size: 8.6pt; }
+  body { max-width: none; padding: 0; }
+  section { margin-top: 3.4rem; }
+  h1 { font-size: 3.3rem; }
+  .mast { margin-bottom: 2.6rem; }
+  .sum { margin-top: 1.2rem; }
+  .sum-row { grid-template-columns: 15rem 8rem 1fr; column-gap: 2rem; min-height: 2.15rem; }
+  .sum .track i { --drop: 1rem; }
+  .sum .total .track i { --drop: 1.9rem; }
+  .three { gap: 2.2rem; margin-top: 1.6rem; }
+  .three li::before { font-size: 2.4rem; margin-bottom: .5rem; }
+  .goods { margin-top: 1.4rem; }
+  .goods td { padding-top: .24rem; padding-bottom: .24rem; }
+  .goods th, .goods td { padding-left: 1.4rem; }
+  .goods .axis::before { top: -.5rem; bottom: -.5rem; }
+  .goods .why td { padding-top: 0; }
+  .weeks { margin-top: 1.5rem; }
+  .plot-area { height: 15rem; }
+  .stock { grid-template-columns: 15rem 1fr; }
+  h2, h3, .intro { break-after: avoid; }
+  .three li, .sum, .goods tr, .weeks, .stock { break-inside: avoid; }
+  details, .wk .read { display: none; }
+  .sheet { break-before: page; margin-top: 0; }
+}
+</style>
+</head>
+<body>
+<header>
+<p class="mast"><b>Captain Conviction</b><span>1 September to 30 November 2026</span></p>
+<h1>127 trades made <em>$323</em> after fees.</h1>
+<p class="lede">$56,794 went in and $58,454 came back. Fees took $1,337. 67 trades made money and 60 trades did not.</p>
+</header>
+<section>
+<h2>Where the money went</h2>
+<div class="sum">
+<div class="sum-row "><span>Trades that closed higher</span><span class="num">$12,236.32</span><span class="track"><i class="have up" style="left:0.000%;width:100.000%"></i></span></div>
+<div class="sum-row "><span>Trades that closed lower</span><span class="num">−$10,576.69</span><span class="track"><i class="" style="left:13.563%;width:86.437%"></i></span></div>
+<div class="sum-row "><span>Fees</span><span class="num">−$1,337.00</span><span class="track"><i class="" style="left:2.637%;width:10.926%"></i></span></div>
+<div class="sum-row total last"><span>Made</span><span class="num">$322.63</span><span class="track"><i class="have" style="left:0.000%;width:2.637%"></i></span></div>
+</div>
+</section>
+<section class="sheet">
+<h2>Market by market</h2>
+<p class="intro">After fees. The largest result comes first.</p>
+<table class="goods">
+<thead><tr><th>Market</th><th class="wide">Trades</th><th class="wide">Made money</th><th class="wide">Put in</th><th>Result</th><th class="plot"></th></tr></thead>
+<tbody>
+<tr><td>GRUDGEPIE<span class="small">11 trades, 7 made money</span></td><td class="num wide">11</td><td class="num wide">7</td><td class="num wide">$5,412</td><td class="num earned">$7,094</td><td class="plot"><div class="track axis" style="--zero:33.321%"><i class="have" style="left:33.321%;width:66.679%"></i></div></td></tr>
+<tr><td>Will the lighthouse cat become mayor of Nook Harbor (round 9)?<span class="small">1 trade, 1 made money</span></td><td class="num wide">1</td><td class="num wide">1</td><td class="num wide">$257</td><td class="num earned">$353</td><td class="plot"><div class="track axis" style="--zero:33.321%"><i class="have" style="left:33.321%;width:3.322%"></i></div></td></tr>
+<tr><td>Will the town clock be fixed this month (round 14)?<span class="small">1 trade, 1 made money</span></td><td class="num wide">1</td><td class="num wide">1</td><td class="num wide">$203</td><td class="num earned">$291</td><td class="plot"><div class="track axis" style="--zero:33.321%"><i class="have" style="left:33.321%;width:2.739%"></i></div></td></tr>
+<tr><td>Will the bake-off end in a draw (round 22)?<span class="small">1 trade, 1 made money</span></td><td class="num wide">1</td><td class="num wide">1</td><td class="num wide">$233</td><td class="num earned">$197</td><td class="plot"><div class="track axis" style="--zero:33.321%"><i class="have" style="left:33.321%;width:1.850%"></i></div></td></tr>
+<tr><td>Will the ferry be late on Monday (round 23)?<span class="small">1 trade, 1 made money</span></td><td class="num wide">1</td><td class="num wide">1</td><td class="num wide">$136</td><td class="num earned">$194</td><td class="plot"><div class="track axis" style="--zero:33.321%"><i class="have" style="left:33.321%;width:1.828%"></i></div></td></tr>
+<tr><td>Will it snow in Port Ellery before Friday (round 3)?<span class="small">1 trade, 1 made money</span></td><td class="num wide">1</td><td class="num wide">1</td><td class="num wide">$200</td><td class="num earned">$156</td><td class="plot"><div class="track axis" style="--zero:33.321%"><i class="have" style="left:33.321%;width:1.465%"></i></div></td></tr>
+<tr><td>Will it snow in Port Ellery before Friday (round 20)?<span class="small">1 trade, 1 made money</span></td><td class="num wide">1</td><td class="num wide">1</td><td class="num wide">$244</td><td class="num earned">$155</td><td class="plot"><div class="track axis" style="--zero:33.321%"><i class="have" style="left:33.321%;width:1.453%"></i></div></td></tr>
+<tr><td>21 other markets<span class="small">45 trades, 26 made money</span></td><td class="num wide">45</td><td class="num wide">26</td><td class="num wide">$17,005</td><td class="num earned minus">−$1,696</td><td class="plot"><div class="track axis" style="--zero:33.321%"><i class="loss" style="left:17.383%;width:15.938%"></i></div></td></tr>
+<tr><td>SADTOASTER<span class="small">15 trades, 10 made money</span></td><td class="num wide">15</td><td class="num wide">10</td><td class="num wide">$7,153</td><td class="num earned minus">−$231</td><td class="plot"><div class="track axis" style="--zero:33.321%"><i class="loss" style="left:31.150%;width:2.170%"></i></div></td></tr>
+<tr><td>Will it snow in Port Ellery before Friday (round 8)?<span class="small">1 trade, 0 made money</span></td><td class="num wide">1</td><td class="num wide">0</td><td class="num wide">$256</td><td class="num earned minus">−$257</td><td class="plot"><div class="track axis" style="--zero:33.321%"><i class="loss" style="left:30.904%;width:2.417%"></i></div></td></tr>
+<tr><td>LEFTSOCK<span class="small">10 trades, 6 made money</span></td><td class="num wide">10</td><td class="num wide">6</td><td class="num wide">$5,254</td><td class="num earned minus">−$447</td><td class="plot"><div class="track axis" style="--zero:33.321%"><i class="loss" style="left:29.117%;width:4.204%"></i></div></td></tr>
+<tr><td>Will the Nook Harbor bridge open on Friday?<span class="small">1 trade, 0 made money</span></td><td class="num wide">1</td><td class="num wide">0</td><td class="num wide">$552</td><td class="num earned minus">−$555</td><td class="plot"><div class="track axis" style="--zero:33.321%"><i class="loss" style="left:28.101%;width:5.220%"></i></div></td></tr>
+<tr><td>BEIGEROCKET<span class="small">11 trades, 7 made money</span></td><td class="num wide">11</td><td class="num wide">7</td><td class="num wide">$6,226</td><td class="num earned minus">−$609</td><td class="plot"><div class="track axis" style="--zero:33.321%"><i class="loss" style="left:27.600%;width:5.720%"></i></div></td></tr>
+<tr><td>TAXFROG<span class="small">11 trades, 5 made money</span></td><td class="num wide">11</td><td class="num wide">5</td><td class="num wide">$5,316</td><td class="num earned minus">−$778</td><td class="plot"><div class="track axis" style="--zero:33.321%"><i class="loss" style="left:26.007%;width:7.314%"></i></div></td></tr>
+<tr><td>DAMPTOAST<span class="small">16 trades, 0 made money</span></td><td class="num wide">16</td><td class="num wide">0</td><td class="num wide">$8,349</td><td class="num earned minus">−$3,545</td><td class="plot"><div class="track axis" style="--zero:33.321%"><i class="loss" style="left:0.000%;width:33.321%"></i></div></td></tr>
+</tbody>
+</table>
+</section>
+<section>
+<h2>Week by week</h2>
+<p class="intro">A trade is counted in the week in which it was opened.</p>
+<table class="plain"><tr><th>Week</th><th>Trades</th><th>Result</th></tr><tr><td>Week of 1 September</td><td class="num">17</td><td class="num minus">−$171</td></tr><tr><td>Week of 7 September</td><td class="num">10</td><td class="num minus">−$521</td></tr><tr><td>Week of 14 September</td><td class="num">17</td><td class="num minus">−$519</td></tr><tr><td>Week of 21 September</td><td class="num">8</td><td class="num minus">−$105</td></tr><tr><td>Week of 28 September</td><td class="num">7</td><td class="num">$7,449</td></tr><tr><td>Week of 5 October</td><td class="num">12</td><td class="num minus">−$1,037</td></tr><tr><td>Week of 12 October</td><td class="num">7</td><td class="num minus">−$1,195</td></tr><tr><td>Week of 19 October</td><td class="num">9</td><td class="num minus">−$1,259</td></tr><tr><td>Week of 26 October</td><td class="num">4</td><td class="num minus">−$1,095</td></tr><tr><td>Week of 2 November</td><td class="num">7</td><td class="num minus">−$635</td></tr><tr><td>Week of 9 November</td><td class="num">13</td><td class="num minus">−$319</td></tr><tr><td>Week of 16 November</td><td class="num">9</td><td class="num minus">−$179</td></tr><tr><td>Week of 23 November</td><td class="num">7</td><td class="num minus">−$92</td></tr><tr><td>Week of 30 November</td><td class="num">0</td><td class="num"></td></tr></table>
+</section>
+<section>
+<h2>How the trades were made</h2>
+<p class="intro">The best trade, in GRUDGEPIE, made $7,389. The other 126 together lost $7,066.</p><p class="intro">Trades that made money were usually kept 2 days, trades that lost money 8 days.</p><p class="intro">27 trades were opened between midnight and 5:00. Together they lost $3,015.</p><p class="intro">The largest trade was $776. The most money in open trades at the same time was $5,788.</p>
+</section>
+<section>
+<h2>If these numbers are heavy</h2>
+<p class="intro">They are about trades, not about you. If this was money you needed, or if stopping has become hard, tell somebody you trust today. Many countries have free and private help lines for debts and for gambling. You do not have to win anything back first.</p>
+</section>
+<section>
+<h2>How this was counted</h2>
+<div class="notes">
+<p><b>Trades.</b> One trade is one purchase, followed until all of it was sold or the market ended. Pieces of one order are one purchase. What was bought first is counted as sold first.</p>
+<p><b>Fees.</b> The fees of buying and of selling are taken off each trade.</p>
+<p><b>Time.</b> The times are used as they stand in the file.</p>
+<p><b>What this is.</b> A count of trades you already made. It is not investment advice, tax advice or a forecast, and it cannot know what any price will do.</p>
+<p><b>Privacy.</b> This page was made on this computer. Nothing was sent anywhere and no wallet was looked up.</p>
+</div>
+</section>
+<p style="margin-top:2.5rem;font-size:1.25rem;color:#111">An example made with an agent skill. Claude, an AI, invented this trader, the coins, the markets and all the numbers. <a href="trader.html">Bring the demon back</a>. <a href="https://github.com/kirilldodon2-ux/roast-my-business">Get your own roast</a>.</p>
+</body>
+</html>
