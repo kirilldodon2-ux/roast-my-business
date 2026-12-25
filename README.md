@@ -9,7 +9,9 @@
 > **119 tea towel sets sold.** On each one, before ads: −$1.45. You found strangers and paid them to take your laundry. 119 times.
 > Raise the price or kill it. Which one, coward?
 
-The shop in the examples does not exist. Claude, an AI, made up all of its numbers.
+He reads blogs and traders too. More about [traders](#traders) below.
+
+The shop and the trader in the examples do not exist. Claude, an AI, made up all of their numbers.
 
 ## What you get
 
@@ -39,6 +41,8 @@ Then say to your agent:
 > Roast my shop. The orders and products exports are in this folder. Punish me.
 
 > Roast my website and my last nine posts. Be gentle.
+
+> Roast my trades. The list is in trades.csv. I can take it.
 
 He asks how hard: **Be gentle**, **Roast me** or **Punish me**. Swearing only on the last one.
 
@@ -86,26 +90,50 @@ Seventy words. He insists on all of them.
 
 One of the three is enough. No Shopify? He can still roast your website and your posts.
 
+A blog without a shop works as well. He looks at the dates between your posts, at your headlines, and at how long you take to say what a post is about.
+
+## Traders
+
+> **127 trades in thirteen weeks.** Your trading apps made $1,337. You made $323. They slept.
+
+Give him a list of your own finished trades. He counts the fees, the trades after midnight, how long you kept the losers, how often you went back into the same thing, and what is left without your one lucky trade. The finished example is in [examples/trader](skills/roast-my-business/examples/trader).
+
+| Your trades are from | What happens |
+| --- | --- |
+| A table with time, market, action, amount, price and fee | he reads it |
+| Kraken, the "trades" export | he reads it |
+| Polymarket | he reads the activity rows, if you already have them as a JSON file. No download was found on its website |
+| Kalshi, Binance, Coinbase, meme coins, anything else as CSV | your agent asks you which column is which, and does not guess |
+
+These readers were written from the official pages of each place, checked on 25 December 2026. They have not met a real export yet.
+
+He laughs about what you did. He never says what to buy, sell or hold, he does not know where a price is going, and he will never tell you to win it back. If your losses are large, your agent asks first whether you can live without that money. If you cannot, there are no jokes.
+
+**Never give anybody your seed phrase, private key, API key or password. Him neither.** He works with files and does not want your wallet address.
+
 ## Your data
 
 - The scripts run on your computer and open no connection. What you show your AI agent goes wherever your agent sends it.
 - The skill tells the agent to leave the orders file to the script. Names and addresses of your customers are left out of every result.
-- He never needs a password. Do not give him one.
+- He never needs a password, a key or a wallet. Do not give him one.
 
 ## What he will not do
 
 Roast somebody who did not ask. Joke about your body, health, family or faith. Fake reviews, hidden fees, tax tricks. Ask him and he says: "I am a demon, not an idiot."
 
-This is a summary for decisions and a joke at your expense. It is not bookkeeping, tax advice or an audit.
+This is a summary for decisions and a joke at your expense. It is not bookkeeping, tax advice, investment advice or an audit.
 
 ## Try it without your own data
 
-Ostrel & Fenn is not a real shop. Claude, an AI, invented it: the shop, its posts and every number in the files. The mistakes are very real.
+Ostrel & Fenn is not a real shop and Captain Conviction is not a real trader. Claude, an AI, invented them: the shop, its posts, the coins, the markets and every number in the files. The mistakes are very real.
 
 ```sh
 cd skills/roast-my-business
 python3 scripts/count.py examples/orders_export.csv examples/products_export.csv --stock-date 2026-11-29 --shop "Ostrel & Fenn" --postage 7412 --fee-rate 2.9+0.30 --ads 11400 --other Packaging=610 --out examples
 python3 scripts/roast.py examples/roast.json --facts examples/facts.json --seen examples/seen.json --out examples/roast.html
+
+python3 scripts/count_trades.py examples/trader/trades.csv --name "Captain Conviction" --from 2026-09-01 --to 2026-11-30 --out examples/trader
+python3 scripts/roast.py examples/trader/roast.json --facts examples/trader/facts.json --out examples/trader/roast.html
 ```
 
 Tests, from the top folder:
@@ -114,13 +142,13 @@ Tests, from the top folder:
 python3 -m unittest discover tests
 ```
 
-They work out a small shop by hand, count 300 random shops a second time in another way, and feed the scripts broken files and dishonest jokes. It has not met a real Shopify export yet. If yours makes it stumble, open an issue, without your customers' data in it.
+They work out a small shop and a small trader by hand, count 300 random shops and 300 random traders a second time in another way, and feed the scripts broken files, dishonest jokes and bad advice. It has not met a real export yet, not from Shopify and not from a trading place. If yours makes it stumble, open an issue, without your customers' data or your own trades in it.
 
 ## Later
 
 Not in this version, maybe in the next one:
 
-- exports from other shop systems, and a test on more real ones
+- exports from other shop systems and trading places, and a test on real ones
 - his voice, for voice assistants
 - last month next to this month: what you promised and what you did
 - the fixed words on the page in more languages

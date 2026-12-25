@@ -34,9 +34,10 @@ Both go into the results folder, next to `facts.json`. Complete examples: `examp
 | `items` | 3 to 9 questions, see below | |
 | `ideas` | up to three: `from`, `name` (20), `text` (330) | |
 | `right` | the one thing done right: `from`, `text` (330) | |
+| `can_afford` | only for a trader with large losses: `true` after the owner clearly said that this is money they can live without. See [trades.md](trades.md) | |
 | `note` | an extra line at the very end, optional. Its numbers may only come from `basics` | 200 |
 
-`bars` takes names from `amounts` in `facts.json`: `money_in`, `products`, `postage`, `fees`, `ads`, `refunds`, `discounts`, `before_ads`, `earned`. An amount below zero cannot be a bar.
+`bars` takes names from `amounts` in `facts.json`: `money_in`, `products`, `postage`, `fees`, `ads`, `refunds`, `discounts`, `before_ads`, `earned`. For a trader: `traded`, `fees` ("Your apps"), `won`, `lost`, `earned`. An amount below zero cannot be a bar.
 
 Each question:
 
@@ -59,4 +60,5 @@ The questions come out in your order, sorted into three parts: numbers, shop win
 - `basics` may be named in `from` too.
 - `$1,661` and `1661` are the same number. `$1,661` and `$1,660.59` are not: use the way it is written in the findings.
 - Every id exists, every picture is there, no email addresses, nothing too long, strong words only on level 3.
+- For a trader: nothing that sounds like advice, a forecast or a call to win it back, and no wallet address.
 - It cannot check meaning. "You lost" in front of a number that was earned goes through. That is why it prints every joke next to its facts at the end: read them.

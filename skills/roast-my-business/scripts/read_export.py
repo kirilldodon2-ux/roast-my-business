@@ -17,7 +17,8 @@ from pathlib import Path
 
 # Currencies that do not have two decimals.
 DECIMALS = {"JPY": 0, "KRW": 0, "VND": 0, "CLP": 0, "ISK": 0, "PYG": 0, "UGX": 0, "XAF": 0, "XOF": 0,
-            "KWD": 3, "BHD": 3, "OMR": 3, "JOD": 3, "TND": 3}
+            "KWD": 3, "BHD": 3, "OMR": 3, "JOD": 3, "TND": 3,
+            "SOL": 3, "BNB": 4, "ETH": 5, "BTC": 6, "XBT": 6}  # trades can be paid in coins
 
 
 class ReportError(Exception):
@@ -70,8 +71,9 @@ class Item:
 
 # ------------------------------------------------------------------ files
 
-def read_table(path):
-    """Returns a list of (row number, {column in lower case: text})."""
+def read_table(path, spelling=None):
+    """Returns a list of (row number, {column in lower case: text}).
+    spelling, if given, is filled with {column in lower case: as the file writes it}."""
     path = Path(path)
     if not path.is_file():
         raise ReportError(f"File not found: {path}")
@@ -99,6 +101,8 @@ def read_table(path):
     if not table:
         raise ReportError(f"{path.name} is empty.")
     header = [cell.strip().lower() for cell in table[0]]
+    if spelling is not None:
+        spelling.update({cell.strip().lower(): cell.strip() for cell in reversed(table[0])})
     rows = []
     for number, cells in enumerate(table[1:], start=2 + skipped):
         if not any(cell.strip() for cell in cells):

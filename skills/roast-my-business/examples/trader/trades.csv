@@ -1,0 +1,255 @@
+time,place,market,action,amount,price,fee,currency
+2026-09-01 09:07:51,coin exchange,SADTOASTER,buy,447158,0.000841,4.83,USD
+2026-09-01 09:22:51,coin exchange,DAMPTOAST,buy,5850,0.07658,5.56,USD
+2026-09-01 09:32:39,coin exchange,TAXFROG,buy,2110,0.2811,7.29,USD
+2026-09-01 10:24:10,coin exchange,GRUDGEPIE,buy,885146,0.0006363,6.93,USD
+2026-09-01 12:00:01,coin exchange,NOPLANCAT,buy,12139,0.06326,9.37,USD
+2026-09-01 13:51:14,coin exchange,BEIGEROCKET,buy,48173,0.01253,7.41,USD
+2026-09-02 00:39:27,coin exchange,BEIGEROCKET,sell,48173,0.01346,7.95,USD
+2026-09-02 09:25:38,coin exchange,LEFTSOCK,buy,9696,0.03063,3.76,USD
+2026-09-02 14:19:06,coin exchange,TAXFROG,sell,2110,0.3038,7.86,USD
+2026-09-02 20:45:15,coin exchange,GRUDGEPIE,sell,885146,0.0007037,7.64,USD
+2026-09-03 11:36:54,coin exchange,MILDPANIC,buy,129929,0.004971,7.92,USD
+2026-09-03 16:02:26,coin exchange,TAXFROG,buy,1730,0.2947,6.30,USD
+2026-09-03 17:23:59,coin exchange,SADTOASTER,sell,447158,0.0009488,5.28,USD
+2026-09-03 18:10:03,prediction market,Will the lighthouse cat become mayor of Nook Harbor (round 2)?,buy,117,0.6,0.42,USD
+2026-09-03 19:31:39,coin exchange,MILDPANIC,sell,129929,0.00554,8.80,USD
+2026-09-04 13:41:37,coin exchange,GRUDGEPIE,buy,432656,0.0006334,3.49,USD
+2026-09-04 16:10:11,coin exchange,DAMPTOAST,sell,5850,0.07155,5.21,USD
+2026-09-04 17:59:03,coin exchange,BEIGEROCKET,buy,25055,0.01453,4.56,USD
+2026-09-04 23:43:43,coin exchange,SADTOASTER,buy,407438,0.001084,5.49,USD
+2026-09-05 14:59:50,coin exchange,SADTOASTER,sell,407438,0.001211,6.10,USD
+2026-09-05 18:38:24,coin exchange,MILDPANIC,buy,55807,0.005778,4.07,USD
+2026-09-05 20:11:36,coin exchange,LEFTSOCK,sell,9696,0.03376,4.13,USD
+2026-09-05 22:13:48,coin exchange,DAMPTOAST,buy,5126,0.05716,3.72,USD
+2026-09-06 07:58:33,coin exchange,BEIGEROCKET,sell,25055,0.01546,4.84,USD
+2026-09-06 09:58:31,coin exchange,LEFTSOCK,buy,15230,0.02952,5.58,USD
+2026-09-06 16:59:23,prediction market,Will the bake-off end in a draw (round 13)?,buy,179,0.79,0.85,USD
+2026-09-07 15:25:22,prediction market,Will the ferry be late on Monday (round 15)?,buy,286,0.7,1.20,USD
+2026-09-07 19:49:01,coin exchange,SADTOASTER,buy,300988,0.001058,4.02,USD
+2026-09-08 02:29:46,coin exchange,BEIGEROCKET,buy,47789,0.01568,9.15,USD
+2026-09-08 13:40:52,prediction market,Will the lighthouse cat become mayor of Nook Harbor (round 2)?,settled,117,1,0.00,USD
+2026-09-09 20:54:04,prediction market,Will it snow in Port Ellery before Friday (round 20)?,buy,400,0.61,1.46,USD
+2026-09-09 23:13:32,coin exchange,NOPLANCAT,sell,12139,0.06039,8.95,USD
+2026-09-10 07:43:36,prediction market,Will the town clock be fixed this month (round 11)?,buy,227,0.68,0.93,USD
+2026-09-10 13:48:28,coin exchange,NOPLANCAT,buy,6310,0.06311,4.97,USD
+2026-09-11 00:13:17,coin exchange,NOPLANCAT,sell,6310,0.06929,5.43,USD
+2026-09-11 15:20:47,coin exchange,MILDPANIC,sell,55807,0.006646,4.64,USD
+2026-09-11 19:22:09,coin exchange,NOPLANCAT,buy,10752,0.06598,8.67,USD
+2026-09-11 21:59:01,coin exchange,MILDPANIC,buy,51385,0.006712,4.33,USD
+2026-09-11 22:40:14,coin exchange,DAMPTOAST,sell,5126,0.02294,1.63,USD
+2026-09-12 07:40:47,coin exchange,MILDPANIC,sell,51385,0.007525,4.83,USD
+2026-09-12 11:54:11,coin exchange,LEFTSOCK,sell,15230,0.03255,6.13,USD
+2026-09-12 17:56:50,coin exchange,DAMPTOAST,buy,30628,0.02165,8.12,USD
+2026-09-13 01:00:21,coin exchange,TAXFROG,sell,1730,0.2453,5.28,USD
+2026-09-13 04:59:08,coin exchange,LEFTSOCK,buy,16168,0.03233,6.45,USD
+2026-09-13 16:20:17,coin exchange,NOPLANCAT,sell,10752,0.07336,9.62,USD
+2026-09-14 11:21:45,coin exchange,MILDPANIC,buy,100660,0.007149,8.79,USD
+2026-09-14 14:21:39,coin exchange,GRUDGEPIE,sell,432656,0.000517,2.89,USD
+2026-09-14 15:47:50,coin exchange,TAXFROG,buy,3356,0.2313,9.47,USD
+2026-09-14 17:00:43,coin exchange,NOPLANCAT,buy,10400,0.06805,8.65,USD
+2026-09-15 03:20:38,coin exchange,MILDPANIC,sell,100660,0.008058,9.88,USD
+2026-09-15 09:03:55,coin exchange,SADTOASTER,sell,300988,0.0008043,3.11,USD
+2026-09-15 16:48:00,coin exchange,LEFTSOCK,sell,16168,0.0352,7.00,USD
+2026-09-16 01:51:07,coin exchange,MILDPANIC,buy,45054,0.007172,4.08,USD
+2026-09-16 02:42:58,coin exchange,LEFTSOCK,buy,21986,0.034,9.13,USD
+2026-09-16 03:41:44,coin exchange,DAMPTOAST,sell,30628,0.01608,6.09,USD
+2026-09-16 03:58:04,coin exchange,SADTOASTER,buy,484394,0.0007557,4.59,USD
+2026-09-16 11:34:48,coin exchange,TAXFROG,sell,3356,0.2607,10.64,USD
+2026-09-16 14:00:51,coin exchange,GRUDGEPIE,buy,766468,0.0004617,4.44,USD
+2026-09-17 03:43:51,coin exchange,MILDPANIC,sell,45054,0.00786,4.44,USD
+2026-09-17 04:33:07,coin exchange,TAXFROG,buy,1222,0.2511,3.88,USD
+2026-09-17 13:38:39,coin exchange,MILDPANIC,buy,97207,0.007957,9.43,USD
+2026-09-17 18:38:13,coin exchange,DAMPTOAST,buy,28540,0.0118,4.24,USD
+2026-09-17 20:18:00,coin exchange,SADTOASTER,sell,484394,0.0008325,5.03,USD
+2026-09-18 05:48:36,prediction market,Will the lighthouse cat become mayor of Nook Harbor (round 7)?,buy,312,0.6,1.12,USD
+2026-09-18 07:40:37,coin exchange,GRUDGEPIE,sell,766468,0.0005021,4.81,USD
+2026-09-18 11:38:55,prediction market,Will the bake-off end in a draw (round 13)?,settled,179,0,0.00,USD
+2026-09-18 15:11:01,coin exchange,MILDPANIC,sell,97207,0.008718,10.31,USD
+2026-09-18 21:03:59,coin exchange,MILDPANIC,buy,49058,0.008488,5.19,USD
+2026-09-19 02:45:53,coin exchange,SADTOASTER,buy,766404,0.0007698,7.25,USD
+2026-09-19 06:57:43,coin exchange,MILDPANIC,sell,49058,0.009144,5.57,USD
+2026-09-19 07:47:57,prediction market,Will the town clock be fixed this month (round 11)?,settled,227,0,0.00,USD
+2026-09-19 09:11:12,coin exchange,GRUDGEPIE,buy,1538147,0.0004714,8.86,USD
+2026-09-19 10:37:45,coin exchange,LEFTSOCK,sell,21986,0.03854,10.31,USD
+2026-09-19 12:19:10,coin exchange,SADTOASTER,sell,766404,0.00084,7.89,USD
+2026-09-19 15:00:12,coin exchange,GRUDGEPIE,sell,1538147,0.0005012,9.40,USD
+2026-09-19 20:20:16,coin exchange,BEIGEROCKET,sell,47789,0.0117,6.88,USD
+2026-09-20 02:57:38,prediction market,Will the ferry be late on Monday (round 15)?,settled,286,0,0.00,USD
+2026-09-20 09:09:52,coin exchange,SADTOASTER,buy,324225,0.0008215,3.40,USD
+2026-09-20 09:35:16,coin exchange,LEFTSOCK,buy,7151,0.03825,3.48,USD
+2026-09-20 23:46:55,prediction market,Will it snow in Port Ellery before Friday (round 17)?,buy,338,0.58,1.18,USD
+2026-09-21 09:50:23,prediction market,Will the lighthouse cat become mayor of Nook Harbor (round 1)?,buy,194,0.8,0.93,USD
+2026-09-21 19:44:13,coin exchange,BEIGEROCKET,buy,49587,0.01358,8.24,USD
+2026-09-21 20:40:00,coin exchange,DAMPTOAST,sell,28540,0.006556,2.46,USD
+2026-09-22 00:55:56,coin exchange,MILDPANIC,buy,62533,0.008712,6.71,USD
+2026-09-22 02:20:11,prediction market,Will it snow in Port Ellery before Friday (round 20)?,settled,400,1,0.00,USD
+2026-09-22 04:09:55,coin exchange,DAMPTOAST,buy,96193,0.006236,7.37,USD
+2026-09-22 14:55:13,prediction market,Will the lighthouse cat become mayor of Nook Harbor (round 9)?,buy,612,0.42,1.54,USD
+2026-09-22 15:04:36,coin exchange,GRUDGEPIE,buy,766695,0.0004272,4.13,USD
+2026-09-23 06:04:23,prediction market,Will the lighthouse cat become mayor of Nook Harbor (round 7)?,settled,312,0,0.00,USD
+2026-09-23 16:06:07,prediction market,Will it snow in Port Ellery before Friday (round 3)?,buy,357,0.56,1.20,USD
+2026-09-24 12:36:15,prediction market,Will it snow in Port Ellery before Friday (round 17)?,settled,338,0,0.00,USD
+2026-09-25 01:37:07,prediction market,Will the lighthouse cat become mayor of Nook Harbor (round 1)?,settled,194,1,0.00,USD
+2026-09-26 17:48:46,coin exchange,LEFTSOCK,sell,7151,0.04295,3.88,USD
+2026-09-27 07:06:55,coin exchange,BEIGEROCKET,sell,49587,0.01498,9.07,USD
+2026-09-27 09:43:08,coin exchange,LEFTSOCK,buy,10451,0.04302,5.58,USD
+2026-09-28 02:49:23,coin exchange,DAMPTOAST,sell,96193,0.002815,3.45,USD
+2026-09-28 04:09:01,coin exchange,BEIGEROCKET,buy,32541,0.01448,5.84,USD
+2026-09-28 09:44:38,coin exchange,DAMPTOAST,buy,172289,0.002766,5.90,USD
+2026-09-28 16:22:23,coin exchange,GRUDGEPIE,sell,766695,0.0004653,4.48,USD
+2026-09-29 05:06:49,prediction market,Will the lighthouse cat become mayor of Nook Harbor (round 9)?,settled,612,1,0.00,USD
+2026-09-29 06:20:41,prediction market,Will the town clock be fixed this month (round 25)?,buy,340,0.58,1.18,USD
+2026-09-29 10:05:17,prediction market,Will it snow in Port Ellery before Friday (round 3)?,settled,357,1,0.00,USD
+2026-10-01 11:04:58,coin exchange,GRUDGEPIE,buy,1421657,0.0005037,8.75,USD
+2026-10-02 14:05:14,coin exchange,NOPLANCAT,sell,10400,0.04247,5.49,USD
+2026-10-02 18:03:44,coin exchange,SADTOASTER,sell,324225,0.000739,3.08,USD
+2026-10-03 04:00:45,prediction market,Will the lighthouse cat become mayor of Nook Harbor (round 16)?,buy,322,0.55,1.06,USD
+2026-10-03 17:59:16,coin exchange,GRUDGEPIE,sell,1421657,0.005776,97.95,USD
+2026-10-03 18:54:39,coin exchange,MILDPANIC,sell,62533,0.004267,3.41,USD
+2026-10-04 05:13:08,coin exchange,LEFTSOCK,sell,10451,0.03467,4.54,USD
+2026-10-04 09:25:20,coin exchange,NOPLANCAT,buy,16858,0.044,9.06,USD
+2026-10-04 15:50:09,coin exchange,DAMPTOAST,sell,172289,0.001482,3.27,USD
+2026-10-04 22:40:03,coin exchange,SADTOASTER,buy,745675,0.0006235,5.76,USD
+2026-10-06 01:05:06,coin exchange,DAMPTOAST,buy,304305,0.001263,4.80,USD
+2026-10-06 04:40:39,coin exchange,TAXFROG,sell,1222,0.1453,2.34,USD
+2026-10-06 11:55:35,coin exchange,MILDPANIC,buy,120729,0.003767,5.64,USD
+2026-10-06 17:12:24,coin exchange,GRUDGEPIE,buy,62260,0.005373,4.21,USD
+2026-10-07 00:21:56,coin exchange,LEFTSOCK,buy,19940,0.03617,8.81,USD
+2026-10-07 18:23:52,coin exchange,SADTOASTER,sell,745675,0.0006925,6.37,USD
+2026-10-08 20:08:41,coin exchange,TAXFROG,buy,2051,0.1357,3.54,USD
+2026-10-09 02:15:46,coin exchange,LEFTSOCK,sell,19940,0.04064,9.87,USD
+2026-10-09 04:26:10,prediction market,Will the town clock be fixed this month (round 25)?,settled,340,1,0.00,USD
+2026-10-09 13:05:11,coin exchange,SADTOASTER,buy,845330,0.0008342,8.62,USD
+2026-10-09 17:40:04,coin exchange,TAXFROG,sell,2051,0.1483,3.85,USD
+2026-10-10 08:49:54,coin exchange,DAMPTOAST,sell,304305,0.0007346,2.89,USD
+2026-10-10 10:49:26,coin exchange,DAMPTOAST,buy,647536,0.0007372,5.91,USD
+2026-10-10 16:43:01,coin exchange,TAXFROG,buy,3698,0.1439,6.56,USD
+2026-10-11 00:07:05,prediction market,Will the town clock be fixed this month (round 5)?,buy,433,0.52,1.35,USD
+2026-10-11 09:42:22,coin exchange,LEFTSOCK,buy,22011,0.03483,9.35,USD
+2026-10-11 15:09:09,prediction market,Will the lighthouse cat become mayor of Nook Harbor (round 16)?,settled,322,1,0.00,USD
+2026-10-11 17:41:29,prediction market,Will the ferry be late on Monday (round 26)?,buy,112,0.7,0.47,USD
+2026-10-11 22:41:27,prediction market,Will the ferry be late on Monday (round 23)?,buy,331,0.41,0.81,USD
+2026-10-12 01:54:37,prediction market,Will the ferry be late on Monday (round 6)?,buy,176,0.52,0.55,USD
+2026-10-12 07:11:38,coin exchange,DAMPTOAST,sell,647536,0.0005868,4.75,USD
+2026-10-12 19:10:32,prediction market,Will it snow in Port Ellery before Friday (round 19)?,buy,280,0.51,0.86,USD
+2026-10-13 00:56:20,prediction market,Will the ferry be late on Monday (round 6)?,settled,176,0,0.00,USD
+2026-10-13 17:31:34,coin exchange,DAMPTOAST,buy,1149012,0.0005636,7.94,USD
+2026-10-14 02:47:36,prediction market,Will the Nook Harbor bridge open on Friday?,buy,600,0.92,3.31,USD
+2026-10-14 04:29:31,coin exchange,NOPLANCAT,sell,16858,0.04961,10.18,USD
+2026-10-14 04:52:50,coin exchange,BEIGEROCKET,sell,32541,0.01144,4.66,USD
+2026-10-15 00:17:54,coin exchange,NOPLANCAT,buy,8065,0.04643,4.69,USD
+2026-10-15 14:25:49,coin exchange,BEIGEROCKET,buy,72224,0.008883,7.86,USD
+2026-10-16 17:58:09,prediction market,Will the Nook Harbor bridge open on Friday?,settled,600,0,0.00,USD
+2026-10-16 23:12:05,coin exchange,TAXFROG,sell,3698,0.1374,6.28,USD
+2026-10-17 12:16:25,prediction market,Will the town clock be fixed this month (round 5)?,settled,433,0,0.00,USD
+2026-10-18 08:16:19,prediction market,Will the lighthouse cat become mayor of Nook Harbor (round 4)?,buy,279,0.61,1.02,USD
+2026-10-19 09:00:18,coin exchange,TAXFROG,buy,4213,0.1453,7.51,USD
+2026-10-19 09:08:39,coin exchange,NOPLANCAT,sell,8065,0.04995,5.02,USD
+2026-10-19 17:57:15,coin exchange,DAMPTOAST,sell,1149012,0.0002955,4.27,USD
+2026-10-19 23:26:19,coin exchange,DAMPTOAST,buy,2409499,0.000276,8.14,USD
+2026-10-19 23:30:25,coin exchange,NOPLANCAT,buy,9836,0.05053,6.14,USD
+2026-10-21 09:18:59,coin exchange,GRUDGEPIE,sell,62260,0.003344,2.71,USD
+2026-10-21 20:17:55,prediction market,Will the ferry be late on Monday (round 23)?,settled,331,1,0.00,USD
+2026-10-22 04:47:39,coin exchange,NOPLANCAT,sell,9836,0.05509,6.68,USD
+2026-10-22 07:06:14,prediction market,Will the ferry be late on Monday (round 26)?,settled,112,0,0.00,USD
+2026-10-22 19:49:28,coin exchange,GRUDGEPIE,buy,162623,0.003211,6.44,USD
+2026-10-23 04:38:01,coin exchange,MILDPANIC,sell,120729,0.002824,4.29,USD
+2026-10-23 06:58:00,coin exchange,LEFTSOCK,sell,22011,0.02673,7.23,USD
+2026-10-23 12:16:54,prediction market,Will it snow in Port Ellery before Friday (round 19)?,settled,280,1,0.00,USD
+2026-10-24 07:31:00,coin exchange,DAMPTOAST,sell,2409499,0.0001265,3.86,USD
+2026-10-25 00:42:50,coin exchange,NOPLANCAT,buy,13387,0.04372,7.19,USD
+2026-10-25 02:32:03,coin exchange,SADTOASTER,sell,845330,0.0005565,5.83,USD
+2026-10-25 03:06:01,coin exchange,LEFTSOCK,buy,22491,0.03092,8.51,USD
+2026-10-25 19:09:29,coin exchange,MILDPANIC,buy,118265,0.002244,3.39,USD
+2026-10-25 19:27:42,prediction market,Will the bake-off end in a draw (round 22)?,buy,431,0.54,1.40,USD
+2026-10-25 20:03:31,coin exchange,DAMPTOAST,buy,6521502,0.0001168,9.29,USD
+2026-10-25 20:07:48,prediction market,Will the lighthouse cat become mayor of Nook Harbor (round 4)?,settled,279,0,0.00,USD
+2026-10-26 17:38:57,coin exchange,BEIGEROCKET,sell,72224,0.006149,5.51,USD
+2026-10-27 19:13:58,coin exchange,SADTOASTER,buy,1324366,0.0005482,8.87,USD
+2026-10-28 02:01:02,prediction market,Will it snow in Port Ellery before Friday (round 8)?,buy,568,0.45,1.53,USD
+2026-10-29 01:30:15,coin exchange,DAMPTOAST,sell,6521502,0.0000882,7.07,USD
+2026-10-29 09:00:29,coin exchange,BEIGEROCKET,buy,94689,0.00806,9.31,USD
+2026-10-29 17:09:56,coin exchange,DAMPTOAST,buy,8064037,0.00007404,7.34,USD
+2026-11-01 09:10:05,prediction market,Will the bake-off end in a draw (round 22)?,settled,431,1,0.00,USD
+2026-11-02 01:39:38,coin exchange,MILDPANIC,sell,118265,0.002541,3.81,USD
+2026-11-02 08:52:05,coin exchange,DAMPTOAST,sell,8064037,0.00003576,3.66,USD
+2026-11-02 15:43:17,coin exchange,DAMPTOAST,buy,11413736,0.00003696,5.25,USD
+2026-11-03 00:33:13,coin exchange,TAXFROG,sell,4213,0.07768,4.12,USD
+2026-11-03 01:14:25,coin exchange,MILDPANIC,buy,239564,0.002673,7.85,USD
+2026-11-03 09:26:17,coin exchange,TAXFROG,buy,6002,0.07746,5.76,USD
+2026-11-04 03:06:07,coin exchange,SADTOASTER,sell,1324366,0.0003842,6.28,USD
+2026-11-04 06:33:24,coin exchange,TAXFROG,sell,6002,0.08228,6.11,USD
+2026-11-04 14:00:27,coin exchange,SADTOASTER,buy,646411,0.0004029,3.33,USD
+2026-11-06 00:00:44,prediction market,Will it snow in Port Ellery before Friday (round 8)?,settled,568,0,0.00,USD
+2026-11-06 05:59:16,coin exchange,BEIGEROCKET,sell,94689,0.005202,6.09,USD
+2026-11-07 00:34:42,coin exchange,TAXFROG,buy,5916,0.0939,6.84,USD
+2026-11-07 07:51:57,coin exchange,DAMPTOAST,sell,11413736,0.00001765,2.63,USD
+2026-11-07 09:33:02,coin exchange,BEIGEROCKET,buy,56011,0.004798,3.43,USD
+2026-11-07 20:26:56,coin exchange,GRUDGEPIE,sell,162623,0.001775,3.67,USD
+2026-11-08 18:19:12,coin exchange,DAMPTOAST,buy,18123155,0.00001797,4.11,USD
+2026-11-09 06:11:07,coin exchange,NOPLANCAT,sell,13387,0.03259,5.42,USD
+2026-11-10 01:42:33,prediction market,Will the bake-off end in a draw (round 24)?,buy,509,0.41,1.25,USD
+2026-11-10 18:17:12,coin exchange,BEIGEROCKET,sell,56011,0.005202,3.70,USD
+2026-11-10 18:22:58,prediction market,Will the bake-off end in a draw (round 21)?,buy,332,0.7,1.39,USD
+2026-11-11 06:29:06,coin exchange,LEFTSOCK,sell,22491,0.02093,5.83,USD
+2026-11-11 09:05:21,coin exchange,GRUDGEPIE,buy,239655,0.001479,4.45,USD
+2026-11-11 20:06:38,coin exchange,MILDPANIC,sell,239564,0.002976,8.71,USD
+2026-11-12 01:16:03,coin exchange,NOPLANCAT,buy,16277,0.02974,5.99,USD
+2026-11-12 09:29:57,prediction market,Will the bake-off end in a draw (round 24)?,settled,509,0,0.00,USD
+2026-11-12 15:21:04,coin exchange,MILDPANIC,buy,95169,0.003377,4.05,USD
+2026-11-12 23:46:11,coin exchange,MILDPANIC,sell,95169,0.003758,4.49,USD
+2026-11-13 04:59:59,coin exchange,BEIGEROCKET,buy,115888,0.004383,6.27,USD
+2026-11-13 15:36:20,prediction market,Will it snow in Port Ellery before Friday (round 10)?,buy,187,0.77,0.86,USD
+2026-11-13 15:53:03,coin exchange,LEFTSOCK,buy,19998,0.01653,4.16,USD
+2026-11-13 17:24:57,prediction market,Will the town clock be fixed this month (round 18)?,buy,255,0.79,1.21,USD
+2026-11-13 18:56:08,coin exchange,MILDPANIC,buy,150605,0.003414,6.35,USD
+2026-11-13 23:59:30,coin exchange,MILDPANIC,sell,150605,0.003747,6.95,USD
+2026-11-14 01:41:05,coin exchange,SADTOASTER,sell,646411,0.0004133,3.41,USD
+2026-11-14 05:07:54,prediction market,Will the town clock be fixed this month (round 14)?,buy,496,0.41,1.22,USD
+2026-11-14 05:54:48,prediction market,Will the bake-off end in a draw (round 21)?,settled,332,1,0.00,USD
+2026-11-14 07:07:34,prediction market,Will it snow in Port Ellery before Friday (round 12)?,buy,130,0.71,0.55,USD
+2026-11-14 16:35:55,coin exchange,BEIGEROCKET,sell,115888,0.004868,6.94,USD
+2026-11-15 18:04:24,prediction market,Will the town clock be fixed this month (round 18)?,settled,255,0,0.00,USD
+2026-11-15 22:03:03,coin exchange,BEIGEROCKET,buy,160811,0.004264,8.39,USD
+2026-11-16 02:08:36,coin exchange,MILDPANIC,buy,89959,0.00451,5.06,USD
+2026-11-16 03:12:48,coin exchange,BEIGEROCKET,sell,160811,0.004563,8.96,USD
+2026-11-16 09:56:33,coin exchange,SADTOASTER,buy,1911900,0.0003684,8.61,USD
+2026-11-16 18:22:13,prediction market,Will the town clock be fixed this month (round 14)?,settled,496,1,0.00,USD
+2026-11-17 06:20:46,coin exchange,DAMPTOAST,sell,18123155,0.000006971,1.73,USD
+2026-11-17 19:26:13,coin exchange,SADTOASTER,sell,1911900,0.0004023,9.38,USD
+2026-11-17 22:49:49,coin exchange,BEIGEROCKET,buy,99735,0.004987,6.15,USD
+2026-11-18 00:45:23,coin exchange,GRUDGEPIE,sell,239655,0.001252,3.80,USD
+2026-11-18 15:04:54,coin exchange,DAMPTOAST,buy,95558813,0.000005901,6.94,USD
+2026-11-19 14:04:46,coin exchange,SADTOASTER,buy,1284923,0.0003865,6.14,USD
+2026-11-20 06:39:06,prediction market,Will it snow in Port Ellery before Friday (round 12)?,settled,130,0,0.00,USD
+2026-11-20 11:18:08,coin exchange,SADTOASTER,sell,1284923,0.0004275,6.77,USD
+2026-11-20 17:34:33,coin exchange,SADTOASTER,buy,845162,0.0004124,4.38,USD
+2026-11-21 03:31:51,coin exchange,NOPLANCAT,sell,16277,0.03352,6.72,USD
+2026-11-21 03:43:33,coin exchange,SADTOASTER,sell,845162,0.0004509,4.76,USD
+2026-11-21 16:46:50,coin exchange,GRUDGEPIE,buy,384904,0.001303,6.20,USD
+2026-11-21 19:08:24,coin exchange,NOPLANCAT,buy,22782,0.03335,9.27,USD
+2026-11-22 17:10:41,coin exchange,SADTOASTER,buy,1043210,0.0004953,6.38,USD
+2026-11-22 19:09:28,coin exchange,NOPLANCAT,sell,22782,0.03699,10.26,USD
+2026-11-22 20:35:20,coin exchange,SADTOASTER,sell,1043210,0.0005388,6.92,USD
+2026-11-23 09:49:26,coin exchange,SADTOASTER,buy,923559,0.0006189,7.03,USD
+2026-11-24 01:15:57,coin exchange,TAXFROG,sell,5916,0.04667,3.52,USD
+2026-11-24 11:51:46,coin exchange,GRUDGEPIE,sell,384904,0.001483,7.02,USD
+2026-11-24 19:46:21,coin exchange,TAXFROG,buy,6482,0.04551,3.74,USD
+2026-11-24 21:49:24,coin exchange,TAXFROG,sell,6482,0.04879,3.99,USD
+2026-11-25 12:35:37,coin exchange,NOPLANCAT,buy,19698,0.02864,6.94,USD
+2026-11-25 14:44:13,prediction market,Will it snow in Port Ellery before Friday (round 10)?,settled,187,0,0.00,USD
+2026-11-25 16:16:30,coin exchange,MILDPANIC,sell,89959,0.002991,3.43,USD
+2026-11-26 16:02:28,coin exchange,DAMPTOAST,sell,95558813,0.00000272,3.32,USD
+2026-11-26 18:20:58,coin exchange,TAXFROG,buy,8394,0.04665,4.89,USD
+2026-11-27 00:15:24,coin exchange,NOPLANCAT,sell,19698,0.03131,7.57,USD
+2026-11-27 12:49:20,coin exchange,GRUDGEPIE,buy,516511,0.001431,9.03,USD
+2026-11-27 16:40:21,coin exchange,MILDPANIC,buy,222777,0.00295,8.05,USD
+2026-11-28 01:03:42,coin exchange,DAMPTOAST,buy,290554169,0.000002364,8.40,USD
+2026-11-28 09:28:26,coin exchange,LEFTSOCK,sell,19998,0.007696,2.06,USD
+2026-11-28 23:35:06,coin exchange,BEIGEROCKET,sell,99735,0.005307,6.53,USD
+2026-11-29 01:08:42,coin exchange,SADTOASTER,sell,923559,0.0006798,7.70,USD
+2026-11-29 04:29:59,coin exchange,GRUDGEPIE,sell,516511,0.001526,9.61,USD
+2026-11-30 16:44:58,coin exchange,MILDPANIC,sell,222777,0.003207,8.73,USD
+2026-11-30 22:29:36,coin exchange,TAXFROG,sell,8394,0.03785,4.01,USD
+2026-11-30 22:50:33,coin exchange,DAMPTOAST,sell,290554169,0.000001819,6.52,USD

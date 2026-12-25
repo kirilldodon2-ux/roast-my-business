@@ -3,7 +3,8 @@
     python3 roast.py roast/roast.json --facts roast/facts.json --seen roast/seen.json --out roast/roast.html
 
 Without an orders file, leave --facts out and give --shop NAME: the demon then
-judges only the shop window and the posts.
+judges only the shop window and the posts. For a blog without a shop give --blog NAME.
+A trader's facts.json comes from count_trades.py and is recognised by itself.
 
 The check comes first. Every joke names the findings it stands on, and every
 number in it must be in those findings. If one is not, no page is written.
@@ -21,8 +22,20 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 LEVELS = {1: "Be gentle", 2: "Roast me", 3: "Punish me"}
 PARTS = {"numbers": "", "window": "Your shop window", "posts": "Your posts"}
+NOT_A_REPORT = "This is not bookkeeping, tax advice or an audit."
+ASKED_FOR = "The insults are for fun, and you asked for them."
+# What the fixed words on the page are for each kind of owner.
+KINDS = {
+    "shop": {"parts": PARTS, "labels": {}, "calm": "No jokes, no demon.",
+             "footer": f"Every number here comes from the shop\u2019s own files, bills and pages. {ASKED_FOR} {NOT_A_REPORT}"},
+    "blog": {"parts": PARTS | {"window": "Your front page"}, "labels": {}, "calm": "No jokes, no demon.",
+             "footer": f"Every number here comes from the blog\u2019s own pages and files. {ASKED_FOR}"},
+    "trader": {"parts": PARTS, "labels": {"fees": "Your apps"}, "calm": "No jokes, no demon, and nobody will tell you to win it back.",
+               "footer": f"Every number here comes from your own list of trades. {ASKED_FOR} The demon counts what you already did. He never says what to buy, sell or "
+                         "hold, and he does not know what happens next. Nobody does. If this is money you need, put the page away and talk to somebody you trust."},
+}
 LABELS = {"money_in": "Sales", "products": "Products", "postage": "Postage", "fees": "Fees", "ads": "Ads", "refunds": "Refunds",
-          "discounts": "Discounts", "before_ads": "Before ads", "earned": "You"}
+          "discounts": "Discounts", "before_ads": "Before ads", "earned": "You", "traded": "Traded", "won": "Won", "lost": "Lost"}
 LONGEST = {"headline": 70, "lede": 260, "shown": 34, "true": 16, "fact": 330, "ask": 130, "name": 20, "text": 330, "note": 200}
 
 # Words of eleven and more count as numbers too. Small ones ("three buttons") are part of normal speech.
@@ -31,6 +44,13 @@ WORDS |= {word: n * 10 for n, word in enumerate("twenty thirty forty fifty sixty
 WORDS |= {"hundred": 100, "thousand": 1000, "million": 1000000}
 ONES = {word: n for n, word in enumerate("one two three four five six seven eight nine".split(), 1)}
 CLAIMS = r"\b(twice|double|triple|half|third|quarters?|most|least|best|worst|first|last|never|always|nobody|none|no one|every|only|all)\b"
+# A trader never gets advice, a forecast or a push to win it back, not even as a joke.
+NO_ADVICE = (
+    r"\b(?:win|make|earn|get)\s+(?:it|that|this|them|your money|the money|everything)\s+(?:all\s+)?back\b", r"\bdouble\s+(?:down|up|it|your)\b", r"\bleverage\w*\b",
+    r"\ball[- ]in\b", r"\b(?:bigger|larger|smaller)\s+(?:bet|trade|position|stake)s?\b", r"\bto the moon\b", r"\btake\s+(?:your\s+)?profits?\b", r"\bstop[- ]loss",
+    r"\bcut\s+(?:your|the)\s+losses\b", r"\blet\s+(?:your|the)\s+winners\b", r"\b(?:should|must|better|now|go|please|always|never|time to|try to)\s+(?:buy|sell|hold|short|bet)\b",
+    r"\b(?:buy|sell|hold|short)\s+(?:more|less|now|it|this|that|them|early|earlier|later|the dip|everything|nothing)\b",
+    r"\b(?:will|going to|about to)\s+(?:go|rise|fall|drop|pump|dump|crash|recover|come back)\b")
 STRONG = r"\b(bastards?|shit\w*|fuck\w*|damn(?!ed)|coward\w*|idiot\w*|arse\w*|ass|crap)\b"
 
 
@@ -55,6 +75,7 @@ def numbers_in(text):
 class Checker:
     def __init__(self, facts, seen, folder):
         self.problems, self.by_hand, self.folder = [], [], folder
+        self.trader = facts.get("kind") == "trader"
         self.known = {"basics": facts["basics"]}
         self.parts = {}
         for finding in facts["findings"]:
@@ -86,6 +107,12 @@ class Checker:
             self.problems.append(f"{where}: there is an email address in '{key}'.")
         if level < 3 and (word := re.search(STRONG, value, re.I)):
             self.problems.append(f"{where}: '{word[0]}' is only for level 3.")
+        if self.trader:
+            for rule in NO_ADVICE:
+                if said := re.search(rule, value, re.I):
+                    self.problems.append(f"{where}: '{said[0]}' in '{key}' sounds like advice, a forecast or a call to win it back. A trader never gets that, not even as a joke.")
+            if re.search(r"\b0x[0-9a-fA-F]{6,}|\b[1-9A-HJ-NP-Za-km-z]{32,}\b", value):
+                self.problems.append(f"{where}: there is a wallet address or a key in '{key}'.")
         allowed = set()
         for name in ["basics", *ids]:
             finding = self.known.get(name)
@@ -114,6 +141,9 @@ def check(roast, facts, seen, folder):
     if level not in LEVELS:
         c.problems.append("'level' must be 1, 2 or 3, and the owner chooses it.")
         level = 1
+    if facts.get("care") and roast.get("can_afford") is not True:
+        c.problems.append("The losses are large. First ask plainly, not as the demon, whether this is money the owner can live without. Only a clear yes becomes "
+                          "'can_afford': true in roast.json. Any other answer: no roast, give mercy.html and stay kind.")
     ids = c.ids("headline", roast)
     c.text("headline", roast, "headline", ids, level)
     c.text("lede", roast, "lede", ids, level)
@@ -248,20 +278,24 @@ def question(item, mark, folder, pictures):
     # the answer and the pen around it must stay in their own column on a wide screen
     size = min(4.75, 23 / rough_width(item["true"]))
     shot = figure(item["picture"], folder) if pictures and item.get("picture") else ""
-    return (f'<li><div class="x"><p class="shown">{marked(item["shown"], "cross")}</p><p class="n"{f' style="--n:{size:.2f}rem"' if size < 4.75 else ""}>{marked(item["true"], mark)}</p>{shot}</div>'
+    smaller = f' style="--n:{size:.2f}rem"' if size < 4.75 else ""
+    return (f'<li><div class="x"><p class="shown">{marked(item["shown"], "cross")}</p><p class="n"{smaller}>{marked(item["true"], mark)}</p>{shot}</div>'
             f'<div class="says"><p>{escape(item["fact"])}</p><p class="ask">{two_lines(item["ask"])}</p></div></li>\n')
 
 
 def build(roast, facts, seen, folder, pictures=True):
+    kind = facts.get("kind", "shop")
+    words = KINDS[kind]
+    headings, labels = words["parts"], LABELS | words["labels"]
     parts = {finding["id"]: "numbers" for finding in facts["findings"]} | {entry["id"]: entry["part"] for entry in seen}
     groups = {part: [] for part in PARTS}
     for i, item in enumerate(roast["items"]):
         part = next((parts[name] for name in item["from"] if parts.get(name, "numbers") != "numbers"), "numbers")
         groups[part].append(question(item, TURN[i % len(TURN)], folder, pictures))
-    body = "".join(f'<section class="part">{f"<h2>{PARTS[part]}</h2>" if PARTS[part] else ""}<ol>\n{"".join(rows)}</ol></section>\n'
+    body = "".join(f'<section class="part">{f"<h2>{headings[part]}</h2>" if headings[part] else ""}<ol>\n{"".join(rows)}</ol></section>\n'
                    for part, rows in groups.items() if rows)
 
-    amounts = [(LABELS[name], facts["amounts"][name]) for name in roast.get("bars", [])]
+    amounts = [(labels[name], facts["amounts"][name]) for name in roast.get("bars", [])]
     sure = {"at most": "You, at most"}.get(facts.get("how_sure"), "You")  # a figure with costs missing must not look final
     widest = max((rough_width(sure if label == "You" else label) for label, _ in amounts), default=0) * 1.5
     room = f' style="--label:{widest:.1f}rem"' if widest > 4 else ""
@@ -274,10 +308,12 @@ def build(roast, facts, seen, folder, pictures=True):
     if ideas:
         many = ("One mad idea", "Two mad ideas", "Three mad ideas")[len(roast["ideas"]) - 1]
         ideas = f'<section class="mad"><h2>{many}</h2>\n<p>Nobody gets hurt and nothing is illegal. I am a demon, not an idiot.</p>\n<ol>\n{ideas}</ol></section>\n'
-    unseen = [name for name, part in (("your shop window", "window"), ("your last nine posts", "posts")) if part not in parts.values()]
-    if not facts["findings"]:
+    unseen = [name for name, part in ((headings["window"].replace("Your", "your"), "window"), ("your last nine posts", "posts")) if part not in parts.values()]
+    if kind == "trader":
+        unseen = []
+    if kind == "shop" and not facts["findings"]:
         unseen.insert(0, "your orders and what your products cost you")
-    pictures_next = (f'<section class="side"><h2>Next time, bring {"numbers" if not facts["findings"] else "pictures"}</h2>\n<p>Show me {" and ".join(unseen)}. '
+    pictures_next = (f'<section class="side"><h2>Next time, bring {"numbers" if kind == "shop" and not facts["findings"] else "pictures"}</h2>\n<p>Show me {" and ".join(unseen)}. '
                      f'I am already disappointed, but I like to be sure.</p></section>\n') if unseen else ""
     answers = list(ONES)[len(roast["items"]) - 1]
     demon = (HERE.parent / "assets" / "demon.svg").read_text(encoding="utf-8")
@@ -303,9 +339,9 @@ def build(roast, facts, seen, folder, pictures=True):
 {body}{ideas}<section class="side"><h2>One thing you did right</h2>
 <p>{escape(roast["right"]["text"])}</p></section>
 {pictures_next}<section class="side"><h2>The safe word is “mercy”</h2>
-<p>Say it and you get the same {"numbers" if facts["findings"] else "findings"} again in a calm, boring voice. No jokes, no demon. Until then you owe me {answers} answers, and I never forget one.</p>
+<p>Say it and you get the same {"numbers" if facts["findings"] else "findings"} again in a calm, boring voice. {words["calm"]} Until then you owe me {answers} answers, and I never forget one.</p>
 <p class="sign"><span></span>Sign here. Blood is traditional. Ink will do.</p></section>
-<footer>Every number here comes from the shop’s own files, bills and pages. The insults are for fun, and you asked for them. This is not bookkeeping, tax advice or an audit.{" " + escape(roast["note"]) if roast.get("note") else ""}</footer>
+<footer>{words["footer"]}{" " + escape(roast["note"]) if roast.get("note") else ""}</footer>
 </body>
 </html>
 """
@@ -325,16 +361,17 @@ def main(argv=None):
     parser.add_argument("roast", help="roast.json, written by the agent")
     parser.add_argument("--facts", help="facts.json, written by count.py")
     parser.add_argument("--shop", help="name of the shop, when there is no facts.json")
+    parser.add_argument("--blog", help="name of the blog, when there is no shop and no facts.json")
     parser.add_argument("--seen", help="seen.json, what the agent saw in the shop window and the posts")
     parser.add_argument("--out", default="roast.html", help="where to write the page")
     parser.add_argument("--no-pictures", action="store_true", help="leave the pictures out of the page")
     args = parser.parse_args(argv)
     try:
         roast = load(args.roast, "The roast")
-        if not args.facts and not (args.shop and args.seen):
-            raise Refused("give --facts, or --shop and --seen when there is no orders file.")
+        if not args.facts and not ((args.shop or args.blog) and args.seen):
+            raise Refused("give --facts, or --shop (or --blog) and --seen when there is no orders file.")
         facts = load(args.facts, "The facts") if args.facts else {
-            "shop": args.shop, "period": "", "amounts": {}, "findings": [], "basics": {"say": [], "numbers": [], "shown": "", "true": ""}}
+            "kind": "shop" if args.shop else "blog", "shop": args.shop or args.blog, "period": "", "amounts": {}, "findings": [], "basics": {"say": [], "numbers": [], "shown": "", "true": ""}}
         seen = load(args.seen, "The notes")["seen"] if args.seen else []
         folder = Path(args.seen or args.roast).resolve().parent
         problems, by_hand = check(roast, facts, seen, folder)

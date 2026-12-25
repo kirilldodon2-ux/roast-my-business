@@ -1,0 +1,89 @@
+{
+  "level": 3,
+  "from": [
+    "fees"
+  ],
+  "headline": "Your trading apps made $1,337. You made $323. They slept.",
+  "lede": "127 trades in thirteen weeks. You pushed $115,248 back and forth to end up with $2.54 a trade. A parking meter earns more, and it gets to stand in the sun.",
+  "bars": [
+    "fees",
+    "earned"
+  ],
+  "items": [
+    {
+      "from": [
+        "one_trade"
+      ],
+      "shown": "Up $323",
+      "true": "−$7,066",
+      "fact": "That is you without one single trade: GRUDGEPIE, on a Thursday, before lunch. The other 126 trades were you. The good one was weather.",
+      "ask": "Who gets the credit for that Thursday? Be careful. I was watching."
+    },
+    {
+      "from": [
+        "night"
+      ],
+      "shown": "27 trades after midnight",
+      "true": "−$3,015",
+      "fact": "Between midnight and five, somebody with your thumbs picks up the phone. On average it costs you $112 a go. Even owls take a night off.",
+      "ask": "What time does the phone leave the bedroom? A time. Not a feeling."
+    },
+    {
+      "from": [
+        "again_DAMPTOAST"
+      ],
+      "shown": "DAMPTOAST, 16 times",
+      "true": "0 wins",
+      "fact": "Sixteen times in, sixteen times out, poorer every time. $3,545. Even a moth takes a break between lamps.",
+      "ask": "What did you know the last time that you did not know the time before?"
+    },
+    {
+      "from": [
+        "held"
+      ],
+      "shown": "67 winners",
+      "true": "2 days",
+      "fact": "That is how long you usually kept them. The 60 losers usually got eight, a pet name and a second chance. You throw back the fish and take the boot home.",
+      "ask": "How do you decide a loser is over? “It comes back” is not an answer. It is a song."
+    },
+    {
+      "from": [
+        "sure"
+      ],
+      "shown": "92% sure",
+      "true": "$0",
+      "fact": "At 2:47 in the morning you paid $552 to win $48, because you knew when the Nook Harbor bridge would open. The bridge did not know. Nobody had told the bridge, you idiot.",
+      "ask": "Where did you get that? Name the source. “Everybody” is not a source."
+    }
+  ],
+  "ideas": [
+    {
+      "from": [
+        "night"
+      ],
+      "name": "Opening hours",
+      "text": "Shops close. You do not. Write your hours on a card and hang it on the screen: closed from midnight. The 27 trades you made after that cost $3,015. A card costs nothing."
+    },
+    {
+      "from": [
+        "again_DAMPTOAST"
+      ],
+      "name": "Tell the fridge",
+      "text": "Before you touch anything, one sentence by hand: why, and what would prove you wrong. Then read it out loud to the fridge. If you cannot finish it with a straight face, you have your answer."
+    },
+    {
+      "from": [
+        "fees"
+      ],
+      "name": "Sunday, two numbers",
+      "text": "Every Sunday write down what you made and what the apps made. This time: $323 and $1,337. Send both to one friend who laughs easily. You will learn to read a fee list very fast."
+    }
+  ],
+  "right": {
+    "from": [
+      "right"
+    ],
+    "text": "Not one of your 127 trades was bigger than $776. So you are foolish, but in small portions. That is the nicest thing I have said all century."
+  },
+  "note": "Captain Conviction, the coins, the markets and all the numbers were invented by Claude, an AI."
+}

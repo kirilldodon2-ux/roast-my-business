@@ -27,6 +27,19 @@ The last nine posts, the profile line and the best post with its comments.
 
 Never guess numbers that are not shown, such as reach or visits. If likes are hidden, say nothing about likes.
 
+## A blog without a shop
+
+Read the front page, the list of all posts with their dates, and the last nine posts from beginning to end.
+
+1. **The rhythm.** Write down the date of each of the last nine posts. What is the longest gap? How many days since the last one? Does the page still promise "every week"?
+2. **The topics.** One word for each of the nine. How many different ones? Which one does the front page promise, and how many posts are about it?
+3. **The headlines.** How many say what the reader gets? How many could stand over any other post? Quote one, word for word.
+4. **The beginning.** How many sentences until the post says what it is about? Count them in three posts.
+5. **The end.** Is there anything to do next: another post, a letter to subscribe to, a question? How many posts simply stop?
+6. **What people read.** Only if the owner has numbers: a list of visits for each post, as a file or a screenshot. Name that file as the `source`. Which post is read most, when was it written, and was there ever a second one about it? No numbers, no word about readers.
+
+Posts belong to `part` `posts`, the front page to `window`. Build the page with `--blog "Name"` instead of `--shop`.
+
 ## Join the places
 
 Go through the findings from the numbers once more and ask of each product: where is it in the window, and is it in the posts?

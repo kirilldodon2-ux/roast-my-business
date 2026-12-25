@@ -69,6 +69,7 @@ p { text-wrap: pretty; }
 .three p { margin-top: .6rem; }
 
 /* products */
+.goods td:first-child, .plain td:first-child { overflow-wrap: anywhere; }
 .goods { width: 100%; margin-top: 2rem; border-collapse: collapse; }
 .goods th { font: 400 .9375rem/1.2 var(--sans); color: var(--soft); text-align: right; padding: 0 0 .7rem 2rem; vertical-align: bottom; }
 .goods th:first-child { text-align: left; padding-left: 0; }
@@ -144,7 +145,7 @@ summary { cursor: pointer; font: .9375rem/1.4 var(--sans); color: var(--soft); }
   .three li::before { font-size: 2.6rem; line-height: .8; margin: 0; }
   .goods, .goods tbody, .goods tr, .goods td { display: block; }
   .goods thead { display: none; }
-  .goods tr { display: grid; grid-template-columns: 1fr auto; margin-bottom: 1.1rem; }
+  .goods tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 1rem; margin-bottom: 1.1rem; }
   .goods td, .goods td:first-child { padding: 0; }
   .goods .wide { display: none; }
   .goods .small { display: block; font-size: 1rem; color: var(--soft); font-weight: 400; }

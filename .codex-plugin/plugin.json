@@ -1,7 +1,7 @@
 {
   "name": "roast-my-business",
-  "version": "1.0.0",
-  "description": "A sarcastic AI demon billionaire reads your shop's numbers, website and posts, and roasts your business with savage questions, mad legal ideas and a calm profit report.",
+  "version": "1.1.0",
+  "description": "A sarcastic AI demon billionaire reads your shop's numbers, website and posts, your blog or your own past trades, and roasts them with savage questions, mad legal ideas and a calm report. No investment advice.",
   "author": {
     "name": "Kirill Dodon",
     "url": "https://dodon.one"
@@ -17,6 +17,10 @@
     "profit",
     "landing-page",
     "social-media",
+    "blog",
+    "trading",
+    "crypto",
+    "polymarket",
     "csv",
     "report",
     "humor"
@@ -25,14 +29,15 @@
   "interface": {
     "displayName": "Roast My Business",
     "shortDescription": "A roast and a report from your AI demon billionaire",
-    "longDescription": "A sarcastic AI demon billionaire reads your shop's numbers, website and posts, and roasts your business with savage questions, mad legal ideas and a calm profit report.",
+    "longDescription": "A sarcastic AI demon billionaire reads your shop's numbers, website and posts, your blog or your own past trades, and roasts them with savage questions, mad legal ideas and a calm report. No investment advice.",
     "developerName": "Kirill Dodon",
     "category": "Productivity",
     "capabilities": [],
     "websiteURL": "https://github.com/kirilldodon2-ux/roast-my-business",
     "defaultPrompt": [
       "Roast my shop. The orders and products exports are in this folder. Punish me.",
-      "Roast my website and my last nine posts. Be gentle."
+      "Roast my website and my last nine posts. Be gentle.",
+      "Roast my trades. The list is in trades.csv. I can take it."
     ]
   }
 }

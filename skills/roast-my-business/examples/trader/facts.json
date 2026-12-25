@@ -1,0 +1,203 @@
+{
+ "kind": "trader",
+ "shop": "Captain Conviction",
+ "currency": "USD",
+ "period": "1 September to 30 November 2026",
+ "how_sure": "known",
+ "care": false,
+ "amounts": {
+  "traded": {
+   "cents": 11524827,
+   "text": "$115,248"
+  },
+  "fees": {
+   "cents": 133700,
+   "text": "$1,337"
+  },
+  "won": {
+   "cents": 1223632,
+   "text": "$12,236"
+  },
+  "lost": {
+   "cents": 1057669,
+   "text": "$10,577"
+  },
+  "earned": {
+   "cents": 32263,
+   "text": "$323"
+  }
+ },
+ "basics": {
+  "id": "basics",
+  "about": "all trades",
+  "at_stake": "$0.00",
+  "shown": "",
+  "true": "",
+  "say": [
+   "127 finished trades in 91 days, 13 full weeks: 1 September to 30 November 2026. One trade is one purchase, followed until it was sold or the market ended.",
+   "$56,794 went in and $58,454 came back, $115,248 pushed back and forth.",
+   "Fees were $1,337. After them the trades made $323, on average $2.54 a trade.",
+   "67 trades made money, 60 trades did not."
+  ],
+  "ask_about": "",
+  "numbers": [
+   "$1,337",
+   "$1,337.00",
+   "$115,248",
+   "$115,248.27",
+   "$2.54",
+   "$322.63",
+   "$323",
+   "$56,794",
+   "$56,794.32",
+   "$58,453.95",
+   "$58,454"
+  ]
+ },
+ "findings": [
+  {
+   "id": "one_trade",
+   "about": "the result without the best trade",
+   "at_stake": "$7,389",
+   "shown": "Up $323",
+   "true": "−$7,066",
+   "say": [
+    "One trade in GRUDGEPIE, bought on Thursday, 1 October at 11:04, made $7,389.",
+    "Without it the other 126 trades lost $7,066.",
+    "There were 10 other trades in GRUDGEPIE."
+   ],
+   "ask_about": "what was different about that one",
+   "numbers": [
+    "$7,066",
+    "$7,066.07",
+    "$7,388.70",
+    "$7,389",
+    "−$7,066",
+    "−$7,066.07"
+   ]
+  },
+  {
+   "id": "again_DAMPTOAST",
+   "about": "the same mistake in DAMPTOAST",
+   "at_stake": "$3,545",
+   "shown": "DAMPTOAST, 16 times",
+   "true": "0 wins",
+   "say": [
+    "DAMPTOAST was bought 16 times. 0 of these trades made money. Together they lost $3,545.",
+    "Every one of them lost money."
+   ],
+   "ask_about": "what was new the last time",
+   "numbers": [
+    "$3,544.95",
+    "$3,545"
+   ]
+  },
+  {
+   "id": "held",
+   "about": "how long winners and losers were kept",
+   "at_stake": "$3,526",
+   "shown": "67 winners",
+   "true": "2 days",
+   "say": [
+    "The 67 trades that made money were usually kept 2 days (the middle one of them).",
+    "The 60 trades that lost money were usually kept 8 days."
+   ],
+   "ask_about": "how the owner decides that a trade is over",
+   "numbers": []
+  },
+  {
+   "id": "night",
+   "about": "trades opened between midnight and 5:00",
+   "at_stake": "$3,015",
+   "shown": "27 trades after midnight",
+   "true": "−$3,015",
+   "say": [
+    "27 trades were opened between midnight and 5:00. Together they lost $3,015, on average $112 a trade.",
+    "11 of them made money, so never say every time.",
+    "The 100 trades opened at other hours made $3,337."
+   ],
+   "ask_about": "what time the phone goes away",
+   "numbers": [
+    "$111.65",
+    "$112",
+    "$3,014.53",
+    "$3,015",
+    "$3,337",
+    "$3,337.16",
+    "−$3,014.53",
+    "−$3,015"
+   ]
+  },
+  {
+   "id": "to_zero",
+   "about": "markets that ended at nothing",
+   "at_stake": "$1,449",
+   "shown": "15 purchases",
+   "true": "$0",
+   "say": [
+    "15 purchases ended at 0. They cost $2,899 together."
+   ],
+   "ask_about": "what these had in common",
+   "numbers": [
+    "$2,898.51",
+    "$2,899"
+   ]
+  },
+  {
+   "id": "fees",
+   "about": "what the trading places took",
+   "at_stake": "$1,337",
+   "shown": "$115,248 traded",
+   "true": "$1,337 fees",
+   "say": [
+    "The places where the trades were made took $1,337 in fees. The owner kept $323.",
+    "Before fees the trades were $1,660 up. Fees took 81 cents of every dollar of it."
+   ],
+   "ask_about": "whether the owner ever looked at the fees of a month",
+   "numbers": [
+    "$1,337",
+    "$1,337.00",
+    "$1,659.63",
+    "$1,660",
+    "$322.63",
+    "$323"
+   ]
+  },
+  {
+   "id": "sure",
+   "about": "the most expensive certainty",
+   "at_stake": "$552",
+   "shown": "92% sure",
+   "true": "$0",
+   "say": [
+    "600 shares of “Will the Nook Harbor bridge open on Friday?” were bought on 14 October at 2:47 at 92 cents each, $552 together.",
+    "Had it come true, they would have made $48. The market ended at 0."
+   ],
+   "ask_about": "where the certainty came from",
+   "numbers": [
+    "$48",
+    "$48.00",
+    "$552",
+    "$552.00"
+   ]
+  },
+  {
+   "id": "right",
+   "about": "the thing the owner did right",
+   "at_stake": "$0.00",
+   "shown": "127 trades",
+   "true": "$776 at most",
+   "say": [
+    "Not one of the 127 trades was bigger than $776. The usual one was $450."
+   ],
+   "ask_about": "nothing. Let it stand",
+   "numbers": [
+    "$449.60",
+    "$450",
+    "$776",
+    "$776.24"
+   ]
+  }
+ ],
+ "notes": []
+}

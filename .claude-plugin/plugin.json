@@ -1,7 +1,7 @@
 {
   "name": "roast-my-business",
-  "version": "1.0.0",
-  "description": "A sarcastic AI demon billionaire reads your shop's numbers, website and posts, and roasts your business with savage questions, mad legal ideas and a calm profit report.",
+  "version": "1.1.0",
+  "description": "A sarcastic AI demon billionaire reads your shop's numbers, website and posts, your blog or your own past trades, and roasts them with savage questions, mad legal ideas and a calm report. No investment advice.",
   "author": {
     "name": "Kirill Dodon",
     "url": "https://dodon.one"
@@ -17,6 +17,10 @@
     "profit",
     "landing-page",
     "social-media",
+    "blog",
+    "trading",
+    "crypto",
+    "polymarket",
     "csv",
     "report",
     "humor"
