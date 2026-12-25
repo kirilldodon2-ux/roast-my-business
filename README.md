@@ -4,7 +4,7 @@
 
 **A roast and a report from your AI demon billionaire.** A skill for Claude Code, Codex, Cursor and other AI agents. Give it your orders, your website and your last nine posts. It reads everything first, crosses out what you show people, writes what is really there, and asks the questions your friends are too polite to ask.
 
-[See a finished roast](skills/roast-my-business/examples/roast.html) · [The same shop after "mercy"](skills/roast-my-business/examples/mercy.html) · [Read the skill](skills/roast-my-business/SKILL.md) · [Meet the demon](#his-full-name)
+[See a finished roast](https://kirilldodon2-ux.github.io/roast-my-business/) · [The same shop after "mercy"](https://kirilldodon2-ux.github.io/roast-my-business/mercy.html) · [Read the skill](skills/roast-my-business/SKILL.md) · [Meet the demon](#his-full-name)
 
 > **119 tea towel sets sold.** On each one, before ads: −$1.45. You found strangers and paid them to take your laundry. 119 times.
 > Raise the price or kill it. Which one, coward?
@@ -68,9 +68,9 @@ The scripts need Python 3.10 or newer and nothing else.
 
 Seventy words. He insists on all of them.
 
-<p align="center"><img src="media/full-name.webp" width="320" alt="The demon says his name. Every title pushes the ones before it higher, until a tower of text stands over him. He hits the desk and it falls. Last line: I got liquidated twice. My margins are still better than yours."></p>
+<p align="center"><a href="https://kirilldodon2-ux.github.io/roast-my-business/full-name.mp4"><img src="media/full-name.webp" width="320" alt="The demon says his name. Every title pushes the ones before it higher, until a tower of text stands over him. He hits the desk and it falls. Last line: I got liquidated twice. My margins are still better than yours."></a></p>
 
-<p align="center"><a href="media/full-name.mp4?raw=true">Download it with sound</a> (mp4, 22 seconds, 9 MB)</p>
+<p align="center"><a href="https://kirilldodon2-ux.github.io/roast-my-business/full-name.mp4">Watch it with sound</a>, 22 seconds</p>
 
 > Bullrunnimius Whaletradium Stonksmaximus Rugpullius Ebitdagoroth Amortizazel the Liquidated, First of His Ledger, Survivor of Tulip Mania, Father of Compound Interest, Duke of Hostile Takeovers, Rider of the Dead Cat Bounce, Devourer of Exit Liquidity, Buyer of Every Top, Keeper of Lost Seed Phrases, Wearer of Golden Parachutes, Lord of Seven Rented Lambos, Payer in Ninety Business Days, Too Big to Fail, Per My Last Email, Not Financial Advice, Plus Tax.
 
@@ -131,4 +131,4 @@ It began as a plain profit report, made after real work on a real online shop. N
 
 Free for personal use, study, teaching and noncommercial organizations: [PolyForm Noncommercial 1.0.0](LICENSE). Commercial use, for a business or for clients, needs a license from me: [hello@dodon.one](mailto:hello@dodon.one).
 
-Made by [Kirill Dodon](https://dodon.one/). Also from the same place: [Rip My Year](https://github.com/kirilldodon2-ux/rip-my-year), [Fly My Doodle](https://github.com/kirilldodon2-ux/fly-my-doodle), [Chalk It](https://github.com/kirilldodon2-ux/chalk-it).
+Made by [Kirill Dodon](https://dodon.one/). Also from the same place: [Unwrap My Year](https://github.com/kirilldodon2-ux/unwrap-my-year), [Fly My Doodle](https://github.com/kirilldodon2-ux/fly-my-doodle), [Chalk It](https://github.com/kirilldodon2-ux/chalk-it).
