@@ -15,7 +15,7 @@ PAGES = (
      '<a href="mercy.html">Say mercy</a> and he leaves. <a href="full-name.mp4">Hear his full name</a>, all seventy words.'),
     ("mercy.html", "mercy.html", "link-mercy.png", "Mercy: what the shop earned",
      "The same invented shop and the same numbers as the roast, told calmly.",
-     '<a href="./">Bring the demon back</a>.'),
+     'Claude, an AI, invented this shop and all its numbers. <a href="./">Bring the demon back</a>.'),
 )
 
 

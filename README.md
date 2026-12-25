@@ -9,6 +9,8 @@
 > **119 tea towel sets sold.** On each one, before ads: −$1.45. You found strangers and paid them to take your laundry. 119 times.
 > Raise the price or kill it. Which one, coward?
 
+The shop in the examples does not exist. Claude, an AI, made up all of its numbers.
+
 ## What you get
 
 - **A page with the worst true things about your shop.** Numbers, shop window and posts, each with one question you can answer today.
@@ -98,7 +100,7 @@ This is a summary for decisions and a joke at your expense. It is not bookkeepin
 
 ## Try it without your own data
 
-Ostrel & Fenn is an invented shop with invented numbers and very real mistakes.
+Ostrel & Fenn is not a real shop. Claude, an AI, invented it: the shop, its posts and every number in the files. The mistakes are very real.
 
 ```sh
 cd skills/roast-my-business
