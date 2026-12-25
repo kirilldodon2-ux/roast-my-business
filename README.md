@@ -2,7 +2,7 @@
 
 ![A demon in a suit, drawn out of currency signs, leans over a desk. Beside him: "Your ads got paid more than you. Fire yourself."](media/cover.png)
 
-**A roast and a report from your AI demon billionaire.** A skill for Claude Code, Codex, Cursor and other AI agents. Give it your orders, your website and your last nine posts. It reads everything first, crosses out what you show people, writes what is really there, and asks the questions your friends are too polite to ask.
+**A roast and a report from your AI demon billionaire.** A skill for Claude Code, Codex, Cursor, Antigravity, Copilot, Gemini CLI and other AI agents. Give it your orders, your website and your last nine posts. It reads everything first, crosses out what you show people, writes what is really there, and asks the questions your friends are too polite to ask.
 
 [See a finished roast](https://kirilldodon2-ux.github.io/roast-my-business/) · [The same shop after "mercy"](https://kirilldodon2-ux.github.io/roast-my-business/mercy.html) · [A roasted trader](https://kirilldodon2-ux.github.io/roast-my-business/trader.html) · [Read the skill](skills/roast-my-business/SKILL.md) · [Meet the demon](#his-full-name)
 
@@ -65,6 +65,7 @@ The scripts need Python 3.10 or newer and nothing else.
 | Claude Code | `.claude/skills/roast-my-business/` |
 | Codex | `.agents/skills/roast-my-business/` |
 | Cursor | `.agents/skills/roast-my-business/` or `.cursor/skills/roast-my-business/` |
+| Antigravity, GitHub Copilot, Gemini CLI, OpenCode, Windsurf | `.agents/skills/roast-my-business/` |
 | Other agents with skills | the folder named in their documentation |
 | Local models and anything else | anywhere, then say "Read roast-my-business/SKILL.md and follow it" |
 
